@@ -1,561 +1,713 @@
-,Title,Artist,Vocals,,Bass,,Lead,,Drums,
-1,bad guy,Billie Eilish,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-1,Bad Romance,Lady Gaga,Vocals 4,0.4,Bass 4,0.4,Lead 2,0.2,Drums 2,0.2
-1,Barbie Girl,Aqua,Vocals 4,0.4,Bass 4,0.4,Lead 2,0.2,Drums 4,0.4
-1,Basket Case,Green Day,Vocals 3,0.3,Bass 5,0.5,Lead 5,8,Drums 6,3
-1,Beautiful Day,U2,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3
-1,Believer,Imagine Dragons,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-1,Blinding Lights,The Weeknd,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-1,Brace for Chaos,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 5,7
-1,Buddy Holly,Weezer,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-1,Butter Barn Hoedown,Epic Games,Vocals 5,0.5,Bass 2,0.2,Lead 5,0.5,Drums 3,0.3
-1,Cake By The Ocean,DNCE,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-1,Can't Feel My Face,The Weeknd,Vocals 4,0.4,Bass 4,0.4,Lead 1,0.1,Drums 1,0.1
-1,Counting Stars,OneRepublic,Vocals 5,2,Bass 2,0.2,Lead 5,7,Drums 4,0.4
-1,Cradles,Sub Urban,Vocals 2,0.2,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-1,Dirty Little Secret,The All-American Rejects,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-1,Dog Days Are Over,Florence + The Machine,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-1,emo girl,mgk ft. WILLOW,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-1,Flickering Flame,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 5,0.5,Drums 5,2
-1,Flowers,Miley Cyrus,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 3,0.3
-1,Gangnam Style,PSY,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-1,get him back!,Olivia Rodrigo,Vocals 5,3,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-1,Go With The Flow,Queens of the Stone Age,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 5,6
-1,good 4 u,Olivia Rodrigo,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 5,6
-1,Heartbreaker,Pat Benatar,Vocals 4,0.4,Bass 2,0.2,Lead 5,6,Drums 5,7
-1,Heat Waves,Glass Animals,Vocals 4,0.4,Bass 1,0.1,Lead 5,0.5,Drums 4,0.4
-1,Highway Tune,Greta van Fleet,Vocals 4,0.4,Bass 3,0.3,Lead 6,6,Drums 4,0.4
-1,Hold Me Closer,Elton John & Britney Spears,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3
-1,i,Kendrick Lamar,Vocals 7,2,Bass 7,3,Lead 4,0.4,Drums 6,5
-1,I Still Haven't Found What I'm Looking For,U2,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-1,Into You,Ariana Grande,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-1,Less Than,Nine Inch Nails,Vocals 2,0.2,Bass 3,0.3,Lead 5,6,Drums 5,2
-1,Make It Known,Epic Games,Vocals 6,1,Bass 3,0.3,Lead 3,0.3,Drums 6,5
-1,March Of The Pigs,Nine Inch Nails,Vocals 3,0.3,Bass 5,3,Lead 5,6,Drums 7,5
-1,Mr. Brightside,The Killers,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 6,5
-1,My Songs Know What You Did in the Dark (Light Em Up),Fall Out Boy,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-1,Nothing's Alright,WitchGang,Vocals 3,0.3,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3
-1,OG (Future Remix),Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 5,7
-1,Party Rock Anthem,LMFAO ft. Lauren Bennett & GoonRock,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 5,0.5
-1,Poison,Bell Biv DeVoe,Vocals 5,0.5,Bass 3,0.3,Lead 1,0.1,Drums 4,0.4
-1,Pompeii,Bastille,Vocals 5,2,Bass 3,0.3,Lead 3,0.3,Drums 5,5
-1,Popular,"The Weeknd, Madonna & Playboi Carti",Vocals 5,0.5,Bass 1,0.1,Lead 4,0.4,Drums 5,0.5
-1,Return of the Tiger,Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 5,3,Drums 6,7
-1,Run It,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3
-1,Save Your Tears,The Weeknd,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 2,0.2
-1,Say So,Doja Cat,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 2,0.2
-1,Seven Nation Army,The White Stripes,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 1,0.1
-1,Show Them Who We Are,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 1,0.1,Drums 5,6
-1,Single Soon,Selena Gomez,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4
-1,Stitches,Shawn Mendes,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 2,0.2
-1,Streets Ignite,Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 5,2
-1,Suddenly I See,KT Tunstall,Vocals 4,0.4,Bass 3,0.3,Lead 5,4,Drums 4,0.4
-1,Switch Up,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-1,Take Me Higher,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 5,7
-1,Take My Breath,The Weeknd,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 4,0.4
-1,The Hand That Feeds,Nine Inch Nails,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-1,The Hills,The Weeknd,Vocals 3,0.3,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3
-1,The Search,NF,Vocals 6,3,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4
-1,Thunder,Imagine Dragons,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3
-1,Timeless,WitchGang,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-1,vampire,Olivia Rodrigo,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-1,Welcome to Paradise,Green Day,Vocals 3,0.3,Bass 6,5,Lead 6,6,Drums 7,7
-1,What Is Love,Haddaway,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-1,When I Come Around,Green Day,Vocals 3,0.3,Bass 5,0.5,Lead 3,0.3,Drums 4,0.4
-1,Winterfest Wish,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 5,5
-1,With Or Without You,U2,Vocals 2,0.2,Bass 1,0.1,Lead 4,0.4,Drums 5,0.5
-1,You Don't Know Me,Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 5,5,Drums 7,4
-1,Zombie,The Cranberries,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-2,(Don't Fear) The Reaper,Blue Öyster Cult,Vocals 3,0.3,Bass 6,3,Lead 6,3,Drums 7,7
-2,8-Bit Beat,Epic Games,Vocals 7,5,Bass 4,0.4,Lead 6,2,Drums 5,0.5
-2,All of Me (Tiësto's Birthday Treatment Remix),John Legend,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-2,All The Small Things,blink-182,Vocals 2,0.2,Bass 2,0.2,Lead 3,0.3,Drums 5,5
-2,Applause,Lady Gaga,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-2,Astronaut In The Ocean,Masked Wolf,Vocals 6,2,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4
-2,Best Buds,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 5,0.5
-2,Big Energy,Latto,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2
-2,Black Hole Sun,Soundgarden,Vocals 3,0.3,Bass 3,0.3,Lead 5,2,Drums 5,0.5
-2,Bloody Mary,Lady Gaga,Vocals 4,0.4,Bass 5,0.5,Lead 3,0.3,Drums 2,0.2
-2,Bloom,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4
-2,Born This Way,Lady Gaga,Vocals 4,0.4,Bass 5,2,Lead 5,0.5,Drums 4,0.4
-2,Boy's A Liar Pt. 2,PinkPantheress & Ice Spice,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-2,Breaking Me,Topic w/ A7S,Vocals 4,0.4,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3
-2,Bust A Move,Young MC,Vocals 6,1,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-2,Call Me Maybe,Carly Rae Jepsen,Vocals 4,0.4,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3
-2,Carry on Wayward Son,Kansas,Vocals 3,0.3,Bass 5,0.5,Lead 7,6,Drums 4,0.4
-2,Closer (Chainsmokers),The Chainsmokers ft. Halsey,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-2,Come & Go,Juice WRLD w/ Marshmello,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 6,4
-2,Don't You Worry Child,Swedish House Mafia ft. John Martin,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-2,Down with the Sickness,Disturbed,Vocals 4,0.4,Bass 5,0.5,Lead 5,6,Drums 5,2
-2,Ella Baila Sola,"Eslabon Armado, Peso Pluma",Vocals 4,0.4,Bass 6,6,Lead 6,6,Drums 3,0.3
-2,Everlong,Foo Fighters,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 7,9
-2,Eyes Closed,Imagine Dragons,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-2,Feel Good Inc,Gorillaz,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-2,Feel It Still,Portugal. The Man,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-2,Firework,Katy Perry,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-2,High Hopes,Panic! At The Disco,Vocals 5,2,Bass 4,0.4,Lead 3,0.3,Drums 5,4
-2,Hysteria,Muse,Vocals 3,0.3,Bass 6,4,Lead 6,2,Drums 5,0.5
-2,I Think I'm OKAY,"mgk, YUNGBLUD, Travis Barker",Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-2,I Wanna Get Better,Bleachers,Vocals 5,0.5,Bass 4,0.4,Lead 6,7,Drums 5,0.5
-2,I Wish,Skee-Lo,Vocals 6,2,Bass 5,0.5,Lead 3,0.3,Drums 2,0.2
-2,It Takes Two,Rob Base & DJ EZ Rock,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3
-2,Just A Girl,No Doubt,Vocals 3,0.3,Bass 4,0.4,Lead 5,3,Drums 4,0.4
-2,Just Dance,Lady Gaga ft. Colby O'Donis,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 1,0.1
-2,Kids,MGMT,Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-2,Like A G6,Far East Movement ft. The Cataracs & Dev,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 5,6
-2,Lucid Dreams,Juice WRLD,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-2,MakeDamnSure,Taking Back Sunday,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-2,Me Too,Meghan Trainor,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 5,3
-2,Mi Gente,J. Balvin & Willy William,Vocals 5,2,Bass 1,0.1,Lead 1,0.1,Drums 5,0.5
-2,Misery Business,Paramore,Vocals 5,0.5,Bass 5,0.5,Lead 6,4,Drums 6,4
-2,Mood,24kGoldn ft. iann dior,Vocals 5,2,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-2,Moves Like Jagger,Maroon 5 ft. Christina Aguilera,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-2,Numb,Linkin Park,Vocals 3,0.3,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3
-2,Paint The Town Red,Doja Cat,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3
-2,Poker Face,Lady Gaga,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 2,0.2
-2,Rain On Me,Lady Gaga & Ariana Grande,Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-2,Ride Wit Me,Nelly ft. City Spud,Vocals 6,1,Bass 2,0.2,Lead 4,0.4,Drums 5,6
-2,Roses (Imanbek Remix),SAINt JHN,Vocals 4,0.4,Bass 2,0.2,Lead 1,0.1,Drums 4,0.4
-2,Sandstorm,Darude,Vocals 5,3,Bass 6,7,Lead 6,4,Drums 5,4
-2,Santeria,Sublime,Vocals 4,0.4,Bass 5,0.5,Lead 5,0.5,Drums 5,8
-2,Scenario,A Tribe Called Quest ft. Leaders Of The New School,Vocals 6,2,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3
-2,Shivers,Ed Sheeran,Vocals 5,3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-2,So What,P!nk,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-2,Song 2,Blur,Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-2,Stupid Love,Lady Gaga,Vocals 4,0.4,Bass 5,6,Lead 1,0.1,Drums 4,0.4
-2,Sucker,Jonas Brothers,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 5,6
-2,Super Freak,Rick James,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3
-2,Surround Sound,JID ft. 21 Savage & Baby Tate,Vocals 7,2,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3
-2,Swim Free,Epic Games,Vocals 5,5,Bass 4,0.4,Lead 5,3,Drums 5,6
-2,t r a n s p a r e n t s o u l,WILLOW ft. Travis Barker,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 6,7
-2,The Edge of Glory,Lady Gaga,Vocals 3,0.3,Bass 2,0.2,Lead 6,2,Drums 3,0.3
-2,The Hunting Ground,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 5,3
-2,The Middle (Jimmy),Jimmy Eat World,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-2,The Middle (Zedd),"Zedd, Maren Morris & Grey",Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5
-2,The Way Life Goes,Lil Uzi Vert ft. Oh Wonder,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-2,What I Got,Sublime,Vocals 5,0.5,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4
-2,What's My Age Again?,blink-182,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 5,0.5
-2,WHATS POPPIN,Jack Harlow,Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4
-2,Wolves,Selena Gomez w/Marshmello,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-2,Woman,Doja Cat,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 5,4
-2,X Gon' Give It To Ya,DMX,Vocals 6,1,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3
-2,XO Tour Llif3,Lil Uzi Vert,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4
-2,YOU DON'T KNOW WHAT YOU'VE GOT,blink-182,Vocals 2,0.2,Bass 3,0.3,Lead 3,0.3,Drums 6,6
-2,You're All Mine,Epic Games,Vocals 4,0.4,Bass 5,0.5,Lead 6,3,Drums 6,4
-2,Your Love (9pm),"ATB, Topic, A7S",Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-3,all the good girls go to hell,Billie Eilish,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 5,3
-3,Bandit,Don Toliver,Vocals 5,3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-3,Before I Forget,Slipknot,Vocals 3,0.3,Bass 5,6,Lead 6,8,Drums 6,8
-3,Beggin',Måneskin,Vocals 5,0.5,Bass 4,0.4,Lead 5,2,Drums 6,5
-3,Better Now,Post Malone,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-3,Blitzkrieg Bop,Ramones,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-3,Breed,Nirvana,Vocals 3,0.3,Bass 5,0.5,Lead 6,6,Drums 5,5
-3,Bring Me To Life,Evanescence,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-3,Bulls On Parade,Rage Against The Machine,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-3,Cantina Band,John Williams & The London Symphony Orchestra,Vocals 6,7,Bass 5,0.5,Lead 6,5,Drums 6,6
-3,Change,Epic Games,Vocals 4,0.4,Bass 5,0.5,Lead 7,4,Drums 5,0.5
-3,Changes,2Pac ft. Talent,Vocals 6,1,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-3,Cheap Thrills,Sia ft. Sean Paul,Vocals 5,2,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4
-3,CHIHIRO,Billie Eilish,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4
-3,Circles,Post Malone,Vocals 2,0.2,Bass 2,0.2,Lead 4,0.4,Drums 1,0.1
-3,Creatures In Heaven,Glass Animals,Vocals 3,0.3,Bass 1,0.1,Lead 4,0.4,Drums 4,0.4
-3,Dragula,Rob Zombie,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-3,Find the Fury,Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 3,0.3,Drums 5,0.5
-3,Fire and Steel,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 5,3,Drums 6,4
-3,Friday I'm In Love,The Cure,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-3,Fuel,Metallica,Vocals 4,0.4,Bass 5,7,Lead 6,8,Drums 5,4
-3,Get Low,Lil Jon & The East Side Boyz ft. Ying Yang Twins,Vocals 6,3,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2
-3,Give Me Everything,"Pitbull ft. Ne-Yo, Afrojack & Nayer",Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-3,Hail To The King,Avenged Sevenfold,Vocals 2,0.2,Bass 2,0.2,Lead 7,4,Drums 2,0.2
-3,Happier Than Ever - Edit,Billie Eilish,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-3,Heathens,Twenty One Pilots,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2
-3,I Had Some Help,Post Malone ft. Morgan Wallen,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-3,Killing In The Name,Rage Against The Machine,Vocals 5,0.5,Bass 5,6,Lead 5,8,Drums 6,8
-3,Kiss Me More,Doja Cat ft. SZA,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2
-3,Lord of the Wasteland,Epic Games,Vocals 3,0.3,Bass 5,3,Lead 5,3,Drums 5,5
-3,Lovin On Me,Jack Harlow,Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3
-3,LUNCH,Billie Eilish,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-3,Maps,Maroon 5,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-3,Master of Puppets,Metallica,Vocals 3,0.3,Bass 7,8,Lead 7,9,Drums 6,6
-3,my ex's best friend,mgk & blackbear,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-3,Next Semester,Twenty One Pilots,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 6,6
-3,Oxytocin,Billie Eilish,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-3,Pea Like Me,Epic Games,Vocals 7,3,Bass 3,0.3,Lead 5,0.5,Drums 5,7
-3,positions,Ariana Grande,Vocals 5,0.5,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3
-3,Ruby Soho,Rancid,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-3,Runaway,WitchGang,Vocals 5,0.5,Bass 1,0.1,Lead 5,0.5,Drums 5,0.5
-3,Sabotage,Beastie Boys,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3
-3,Savage,Megan Thee Stallion,Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3
-3,Side To Side,Ariana Grande ft. Nicki Minaj,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 5,7
-3,Silly Bros,Epic Games,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3
-3,Starships,Nicki Minaj,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 3,0.3
-3,Stressed Out,Twenty One Pilots,Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-3,Stronger (What Doesn't Kill You),Kelly Clarkson,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2
-3,Sweet Victory,Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2
-3,the boy is mine,Ariana Grande,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-3,THE DINER,Billie Eilish,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2
-3,Therefore I Am,Billie Eilish,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 2,0.2
-3,This Is How We Do It,Montell Jordan,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3
-3,Toxicity,System Of A Down,Vocals 3,0.3,Bass 5,7,Lead 5,8,Drums 6,3
-3,"yes, and?",Ariana Grande,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-3,Youngblood,5 Seconds of Summer,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-4,24K Magic,Bruno Mars,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3
-4,abcdefu,GAYLE,Vocals 3,0.3,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2
-4,Ain't No Rest For The Wicked,Cage The Elephant,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-4,All The Stars,Kendrick Lamar ft. SZA,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-4,Battery,Metallica,Vocals 4,0.4,Bass 5,3,Lead 7,9,Drums 7,9
-4,Black Beatles,Rae Sremmurd ft. Gucci Mane,Vocals 4,0.4,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4
-4,Blueberry Faygo,Lil Mosey,Vocals 4,0.4,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3
-4,Bouncin' Back,Epic Games,Vocals 6,1,Bass 4,0.4,Lead 4,0.4,Drums 5,2
-4,Butter,BTS,Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 3,0.3
-4,Can't Stop The Feeling!,Justin Timberlake,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-4,DÁKITI,Bad Bunny and Jhayco,Vocals 5,4,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2
-4,Day 'N' Nite,Kid Cudi,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3
-4,Dreamer,Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 4,0.4,Drums 7,5
-4,Dynamite (BTS),BTS,Vocals 5,2,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2
-4,Enter Sandman,Metallica,Vocals 3,0.3,Bass 4,0.4,Lead 6,4,Drums 5,0.5
-4,Everybody Falls (Chill Mix),Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,6
-4,Fade to Black,Metallica,Vocals 2,0.2,Bass 5,9,Lead 6,5,Drums 6,6
-4,For Whom The Bell Tolls,Metallica,Vocals 3,0.3,Bass 4,0.4,Lead 5,4,Drums 3,0.3
-4,Gimmie The Light,Sean Paul,Vocals 6,2,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2
-4,Hey Brother,Avicii,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-4,Holiday,Green Day,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-4,Hollaback Girl,Gwen Stefani,Vocals 2,0.5,Bass 1,0.1,Lead 1,0.1,Drums 4,0.2
-4,HUMBLE.,Kendrick Lamar,Vocals 4,0.4,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3
-4,Inferno Island (Molten Mix),Epic Games,Vocals 1,0.1,Bass 4,0.4,Lead 4,0.4,Drums 5,5
-4,Let You Down,NF,Vocals 6,2,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4
-4,Lux Æterna,Metallica,Vocals 3,0.3,Bass 5,4,Lead 6,6,Drums 6,3
-4,Never Back Down,NickEh30,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 5,8
-4,Nothing Else Matters,Metallica,Vocals 3,0.3,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4
-4,One,Metallica,Vocals 3,0.3,Bass 7,8,Lead 7,10,Drums 6,5
-4,Panda,Desiigner,Vocals 6,3,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4
-4,Paradise City,Guns N' Roses,Vocals 5,0.5,Bass 6,5,Lead 7,10,Drums 5,4
-4,Ride the Lightning,Metallica,Vocals 3,0.3,Bass 7,9,Lead 7,9,Drums 7,7
-4,S.O.M.P.,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 7,7,Drums 5,2
-4,Sad But True,Metallica,Vocals 3,0.3,Bass 4,0.4,Lead 6,3,Drums 5,0.5
-4,Seek & Destroy,Metallica,Vocals 3,0.3,Bass 6,7,Lead 7,8,Drums 5,5
-4,Sexy And I Know It,LMFAO,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 2,0.2
-4,Sky Surfer (Neon Rush Remix),Epic Games,Vocals 4,0.4,Bass 6,6,Lead 5,3,Drums 6,4
-4,Sweet Child O' Mine,Guns N' Roses,Vocals 3,0.3,Bass 4,0.4,Lead 6,4,Drums 4,0.4
-4,The Boys Are Back In Town,Thin Lizzy,Vocals 4,0.4,Bass 5,8,Lead 5,7,Drums 4,0.4
-4,The Final Countdown,Europe,Vocals 2,0.2,Bass 5,3,Lead 6,6,Drums 4,0.4
-4,The Night Porter,Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 3,0.3
-4,The Unforgiven,Metallica,Vocals 3,0.3,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3
-4,Tití Me Preguntó,Bad Bunny,Vocals 6,7,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-4,Too Sweet,Hozier,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 5,6
-4,Unsainted,Slipknot,Vocals 5,0.5,Bass 5,3,Lead 5,4,Drums 7,10
-4,Uptown Funk,Mark Ronson ft. Bruno Mars,Vocals 5,0.5,Bass 5,0.5,Lead 3,0.3,Drums 4,0.4
-4,Walk Em Down,NLE Choppa ft. Roddy Ricch,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-4,We Like To Party! (The Vengabus),Vengaboys,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-4,Welcome To The Jungle,Guns N' Roses,Vocals 4,0.4,Bass 5,2,Lead 6,5,Drums 5,0.5
-4,Wherever I May Roam,Metallica,Vocals 3,0.3,Bass 3,0.3,Lead 6,6,Drums 4,0.4
-4,Would?,Alice In Chains,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,4
-5,American Idiot,Green Day,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,3
-5,Apple,Charli xcx,Vocals 3,0.3,Bass 4,0.4,Lead 5,0.5,Drums 3,0.3
-5,Better Off Alone,Alice Deejay,Vocals 1,0.1,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-5,Beyond the Flame,Epic Games,Vocals 3,0.3,Bass 5,5,Lead 7,10,Drums 7,8
-5,Big Poppa,The Notorious B.I.G.,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3
-5,Boulevard of Broken Dreams,Green Day,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2
-5,Broccoli,DRAM ft. Lil Yachty,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2
-5,bury a friend,Billie Eilish,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-5,CAIRO,"Karol G, Ovy On The Drums",Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 4,0.4
-5,Don't Let Me Down,The Chainsmokers ft. Daya,Vocals 2,0.2,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-5,Dynamite (Taio),Taio Cruz,Vocals 3,0.3,Bass 3,0.3,Lead 6,9,Drums 3,0.3
-5,Espresso,Sabrina Carpenter,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 2,0.2
-5,Feather,Sabrina Carpenter,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2
-5,Fell On Black Days,Soundgarden,Vocals 3,0.3,Bass 3,0.3,Lead 6,3,Drums 5,0.5
-5,Fighter,Christina Aguilera,Vocals 5,0.5,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3
-5,Fly,Quavo and Lenny Kravitz,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-5,For Latveria,Epic Games,Vocals 2,0.2,Bass 3,0.3,Lead 7,4,Drums 3,0.3
-5,Gwenpool's Multiverse,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-5,Happy (Pharrell),Pharrell Williams,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 2,0.2
-5,HOT TO GO!,Chappell Roan,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-5,I'm a Winner,Epic Games,Vocals 6,1,Bass 2,0.2,Lead 5,3,Drums 5,4
-5,I'm Not Okay (I Promise),My Chemical Romance,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,4
-5,In The End,Linkin Park,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 5,0.5
-5,Inferno Island,Epic Games,Vocals 2,0.2,Bass 5,0.5,Lead 5,0.5,Drums 6,3
-5,Juicy,The Notorious B.I.G.,Vocals 6,2,Bass 3,0.3,Lead 5,5,Drums 2,0.2
-5,Keep Poppin,Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 6,1,Drums 4,0.4
-5,MONTERO (Call Me By Your Name),Lil Nas X,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3
-5,My Oh My,Ava Max,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4
-5,Nightmare,Avenged Sevenfold,Vocals 3,0.3,Bass 7,6,Lead 6,5,Drums 6,9
-5,Nightmare's Choice,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-5,Notorious Thugs,The Notorious B.I.G.,Vocals 7,5,Bass 1,0.1,Lead 4,0.4,Drums 5,7
-5,Ocean Breeze Beats,Epic Games,Vocals 3,0.3,Bass 5,0.5,Lead 3,0.3,Drums 5,0.5
-5,OKI DOKI,Karol G,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-5,Orbital Overload,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 6,5,Drums 5,0.5
-5,Paradise Pulse,Epic Games,Vocals 2,0.2,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-5,PROVENZA (REMIX),Karol G ft. Tiësto,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4
-5,Pump Up The Jam,Technotronic,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 6,2
-5,QLONA,Karol G ft. Peso Pluma,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 1,0.1
-5,Replay,Iyaz,Vocals 5,0.5,Bass 1,0.1,Lead 4,0.4,Drums 5,5
-5,Say It Ain't So,Weezer,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-5,Say It Proud,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 5,3
-5,September,"Earth, Wind & Fire",Vocals 4,0.4,Bass 4,0.4,Lead 5,3,Drums 3,0.3
-5,SexyBack,Justin Timberlake ft. Timbaland,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-5,Somebody Told Me,The Killers,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 5,7
-5,Stargazing,Myles Smith,Vocals 4,0.4,Bass 1,0.1,Lead 4,0.4,Drums 2,0.2
-5,Stick Season,Noah Kahan,Vocals 5,0.5,Bass 5,0.5,Lead 4,0.4,Drums 1,0.1
-5,Take Over Control,Afrojack ft. Eva Simmons,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-5,The Business,Tiësto,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-5,The Claw,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4
-5,The Nights,Avicii,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-5,The Sound of Silence,Disturbed,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 1,0.1
-5,The Spins,"Mac Miller, Empire of the Sun",Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 2,0.2
-5,Toxic,Britney Spears,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2
-5,Tusa,Karol G ft. Nicki Minaj,Vocals 6,1,Bass 2,0.2,Lead 1,0.1,Drums 1,0.1
-5,Undone - The Sweater Song,Weezer,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-5,Unholy,Sam Smith w/ Kim Petras,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 2,0.2
-5,Way Too Fast,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 5,0.5
-5,What Do You Mean?,Justin Bieber,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 2,0.2
-5,"Whenever, Wherever",Shakira,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-6,Africa,Toto,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3
-6,All Eyez On Me,2Pac ft. Big Syke,Vocals 6,2,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-6,All I Do Is Win,"DJ Khaled ft. T-Pain, Ludacris, Snoop Dogg & Rick Ross",Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-6,All I Want For Christmas Is You,Mariah Carey,Vocals 6,2,Bass 4,0.4,Lead 5,3,Drums 4,0.4
-6,Armed And Dangerous,Juice WRLD,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-6,Ballin',Mustard ft. Roddy Ricch,Vocals 6,3,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-6,Bang Bang,"Jessie J, Nicki Minaj, Ariana Grande",Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 5,0.5
-6,Barbarian,Juice WRLD,Vocals 6,2,Bass 1,0.1,Lead 4,0.4,Drums 5,8
-6,Beautiful,Snoop Dogg ft. Pharrell & Uncle Charlie Wilson,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-6,Beautiful Things,Benson Boone,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-6,BIRDS OF A FEATHER,Billie Eilish,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-6,Bones,Imagine Dragons,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-6,Bounce Back,Big Sean,Vocals 6,2,Bass 2,0.2,Lead 3,0.3,Drums 5,9
-6,Break The Curse,Epic Games,Vocals 6,1,Bass 5,0.5,Lead 6,9,Drums 6,3
-6,Bunny Bounce (Murda Beatz Remix),Epic Games ft. Murda Beatz,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-6,Californication,Red Hot Chili Peppers,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-6,Cat's Prowl,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 6,6
-6,Centuries,Fall Out Boy,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 2,0.2
-6,Crank That (Soulja Boy),Soulja Boy Tell 'Em,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3
-6,Dancing in the Flames,The Weeknd,Vocals 4,0.4,Bass 4,0.4,Lead 6,3,Drums 5,0.5
-6,Demons,Imagine Dragons,Vocals 2,0.2,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-6,Disease,Lady Gaga,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3
-6,Drop It Like It's Hot,Snoop Dogg ft. Pharrell,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 1,0.1
-6,Empty Out Your Pockets,Juice WRLD,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-6,Everybody (Backstreet's Back),Backstreet Boys,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-6,Fat Lip,Sum 41,Vocals 5,0.5,Bass 4,0.4,Lead 5,4,Drums 4,0.4
-6,Fireball,Pitbull ft. John Ryan,Vocals 6,1,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3
-6,For The Night,Pop Smoke w/ Lil Baby & DaBaby,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-6,FTCU,Nicki Minaj,Vocals 4,0.4,Bass 2,0.2,Lead 1,0.1,Drums 4,0.4
-6,Get Busy,Sean Paul,Vocals 4,0.4,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3
-6,Ghost,Justin Bieber,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 2,0.2
-6,Give It Away,Red Hot Chili Peppers,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-6,Hey Ya!,Outkast,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 1,0.1
-6,Hips Don't Lie,Shakira ft. Wyclef Jean,Vocals 5,3,Bass 2,0.2,Lead 5,3,Drums 4,0.4
-6,In Ha Mood,Ice Spice,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-6,Industry Baby,Lil Nas X ft. Jack Harlow,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4
-6,Kryptonite,3 Doors Down,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-6,Larry's Place,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 6,9,Drums 6,5
-6,Lean Back,Terror Squad ft. Remy & Fat Joe,Vocals 6,1,Bass 1,0.1,Lead 4,0.4,Drums 2,0.2
-6,Lean Wit Me,Juice WRLD,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-6,Limitless (Murda Beatz Remix),Epic Games ft. Murda Beatz,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 5,4
-6,Lonely Boy,The Black Keys,Vocals 2,0.2,Bass 1,0.1,Lead 4,0.4,Drums 4,0.4
-6,Magenta Ride,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4
-6,Mambo No. 5 (A Little Bit of...),Lou Bega,Vocals 5,0.5,Bass 1,0.1,Lead 4,0.4,Drums 4,0.4
-6,MILLION DOLLAR BABY,Tommy Richman,Vocals 5,0.5,Bass 4,0.4,Lead 2,0.2,Drums 3,0.3
-6,My House,Flo Rida,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2
-6,NIGHT DANCER,imase,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 5,3
-6,Night Rose's Song,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 6,7
-6,Oh Shhh...,Ice Spice ft. Travis Scott,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 5,8
-6,Radioactive,Imagine Dragons,Vocals 2,0.2,Bass 5,6,Lead 3,0.3,Drums 2,0.2
-6,Regulate,Warren G ft. Nate Dogg,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-6,Right Round,"Flo Rida, Kesha",Vocals 5,0.5,Bass 1,0.1,Lead 5,0.5,Drums 3,0.3
-6,Robbery,Juice WRLD,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3
-6,Run It Up (Epic Games),Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,5
-6,Sizzlin' Sunshine,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,6
-6,Snow (Hey Oh),Red Hot Chili Peppers,Vocals 4,0.4,Bass 4,0.4,Lead 6,7,Drums 3,0.3
-6,Spies! (Marshmello Remix),Epic Games ft. Marshmello,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,6
-6,Spies! (Murda Beatz Remix),Epic Games ft. Murda Beatz,Vocals 6,2,Bass 1,0.1,Lead 5,3,Drums 4,0.4
-6,"Sugar, We're Goin Down",Fall Out Boy,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,4
-6,Super Bass,Nicki Minaj,Vocals 6,1,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-6,Take On Me,a-ha,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,8
-6,The Brave,YOASOBI,Vocals 6,1,Bass 6,3,Lead 7,4,Drums 6,5
-6,The Diary Of Jane,Breaking Benjamin,Vocals 3,0.3,Bass 5,0.5,Lead 4,0.4,Drums 6,2
-6,"This Ain't A Scene, It's An Arms Race",Fall Out Boy,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,5
-6,Tropical Heat,Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 5,4,Drums 6,7
-6,Tubthumping,Chumbawamba,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 5,8
-6,Turn Up,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3
-6,Walk This Way,Run DMC ft. Aerosmith,Vocals 5,0.5,Bass 2,0.2,Lead 5,3,Drums 3,0.3
-6,Whine Up,Kat DeLuna ft. Elephant Man,Vocals 5,2,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-6,Wild Ones (Flo Rida),Flo Rida ft. Sia,Vocals 5,2,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-6,Wishing Well,Juice WRLD,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-6,"Young, Wild & Free",Snoop Dogg & Wiz Khalifa ft. Bruno Mars,Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-7,Adam's Song,blink-182,Vocals 2,0.2,Bass 4,0.4,Lead 3,0.3,Drums 5,4
-7,Ain't It Fun,Paramore,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 4,0.4
-7,Airplanes,B.o.B. ft. Hayley Williams,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-7,Beauty and a Beat,Justin Bieber ft. Nicki Minaj,Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-7,Bling-Bang-Bang-Born,Creepy Nuts,Vocals 7,4,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3
-7,Built Together,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 6,2,Drums 3,0.3
-7,Cherry Cordial,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3
-7,Closer (Ne-Yo),Ne-Yo,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5
-7,Crimson Barony,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 5,3,Drums 7,9
-7,Daisy 2.0,Ashnikko ft. Hatsune Miku,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-7,Decade,Dixie Flatline ft. Hatsune Miku,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3
-7,Dexting,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 6,6
-7,Don't Cross Me,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 5,5
-7,Faint,Linkin Park,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-7,Fell In Love With A Girl,The White Stripes,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2
-7,First Person,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-7,Gasolina,Daddy Yankee,Vocals 6,2,Bass 2,0.2,Lead 5,8,Drums 4,0.4
-7,Godzilla,Blue Öyster Cult,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4
-7,I Want It That Way,Backstreet Boys,Vocals 3,0.3,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2
-7,I Write Sins Not Tragedies,Panic! At The Disco,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-7,IDOL,YOASOBI,Vocals 6,1,Bass 5,0.5,Lead 6,3,Drums 7,9
-7,Insane in the Brain,Cypress Hill,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2
-7,Last Resort (2020),Papa Roach,Vocals 4,0.4,Bass 3,0.3,Lead 5,3,Drums 5,3
-7,Lose Control,Teddy Swims,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-7,Love Don't Cost A Thing,Jennifer Lopez,Vocals 5,2,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5
-7,M@GICAL☆CURE! LOVE SHOT!,SAWTOWNE ft. Hatsune Miku,Vocals 6,2,Bass 5,0.5,Lead 7,8,Drums 6,6
-7,Melt,ryo (supercell) ft. Hatsune Miku,Vocals 4,0.4,Bass 5,4,Lead 6,3,Drums 6,8
-7,MIA,Bad Bunny & Drake,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4
-7,Miku,"Anamanaguchi, Hatsune Miku",Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-7,Never Gonna Give You Up,Rick Astley,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-7,No Scrubs,TLC,Vocals 6,1,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-7,Not Without a Fight,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-7,On The Floor,Jennifer Lopez ft. Pitbull,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-7,Overcompensate,Twenty One Pilots,Vocals 5,2,Bass 4,0.4,Lead 5,4,Drums 6,3
-7,Party Like A Rock Star,Shop Boyz,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-7,Pumped Up Kicks,Foster The People,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-7,Roar,Katy Perry,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-7,Runamok,Tasty Bois (ft. Backchat),Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 5,0.5
-7,Short Skirt/Long Jacket,Cake,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3
-7,Somebody That I Used To Know,Gotye ft. Kimbra,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 5,3
-7,Sour 'n Sweet,Epic Games,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 5,3
-7,Stacy's Mom,Fountains of Wayne,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-7,Still Into You,Paramore,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,3
-7,Takaneno Hanakosan,back number,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 5,3
-7,The Emptiness Machine,Linkin Park,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-7,The Pretender,Foo Fighters,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,5
-7,The Way I Are,Timbaland ft. Keri Hilson & D.O.E.,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2
-7,Through the Fire and Flames,DragonForce,Vocals 3,0.3,Bass 6,9,Lead 7,12,Drums 7,10
-7,Up From The Bottom,Linkin Park,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-7,Welcome Home,Coheed and Cambria,Vocals 3,0.3,Bass 5,0.5,Lead 5,3,Drums 5,3
-7,Who Let The Dogs Out,Baha Men,Vocals 6,2,Bass 3,0.3,Lead 4,0.4,Drums 5,7
-7,Work Work,Britney Spears,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-7,World Is Mine,ryo (supercell) ft. Hatsune Miku,Vocals 5,0.5,Bass 5,3,Lead 5,2,Drums 6,4
-7,Yoru Ni Kakeru,YOASOBI,Vocals 6,1,Bass 6,3,Lead 7,5,Drums 6,3
-8,2055,Sleepy Hallow,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 1,0.1
-8,A Bar Song,Shaboozey,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3
-8,afraid,2hollis ft. Nate Sib,Vocals 5,0.5,Bass 2,0.2,Lead 6,8,Drums 3,0.3
-8,Alien Boy,Oliver Tree,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-8,All My People,Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-8,Basic Being Basic,Djo,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3
-8,Bed Chem,Sabrina Carpenter,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-8,Blame Brett,The Beaches,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-8,C.R.E.A.M. (Cash Rules Everything Around Me),Wu-Tang Clan,Vocals 5,2,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-8,Chrome Dome (Fortnite Rearrangement),John Williams,Vocals 5,3,Bass 4,0.4,Lead 7,7,Drums 3,0.3
-8,Dark Horse,Katy Perry ft. Juicy J,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3
-8,Dream On,Aerosmith,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 2,0.2
-8,Free Bird,Lynyrd Skynyrd,Vocals 2,0.2,Bass 7,9,Lead 7,9,Drums 6,7
-8,"Good Luck, Babe!",Chappell Roan,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-8,Heavy,The Marías,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-8,Hot In Herre,Nelly,Vocals 6,1,Bass 1,0.1,Lead 1,0.1,Drums 5,2
-8,if u think i'm pretty,Artemas,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2
-8,Infinite Hype (DJ Skee Remix),Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 6,5
-8,Juno,Sabrina Carpenter,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3
-8,Lapti Nek (Jabba's Palace),John Williams & The London Symphony Orchestra,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-8,Liar,Jelly Roll,Vocals 3,0.3,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3
-8,Livin' La Vida Loca,Ricky Martin,Vocals 5,0.5,Bass 3,0.3,Lead 5,3,Drums 5,0.5
-8,Magnetic,ILLIT,Vocals 4,0.4,Bass 4,0.4,Lead 6,2,Drums 4,0.4
-8,Make the Crowd Roar,Epic Games,Vocals 4,0.4,Bass 5,0.5,Lead 5,2,Drums 5,6
-8,Make You Mine,Madison Beer,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-8,Move Like the Mist,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-8,No Doubt,ENHYPEN,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-8,Nonsense,Sabrina Carpenter,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-8,Please Please Please,Sabrina Carpenter,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 2,0.2
-8,redrum,21 Savage,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3
-8,Seven,"Jung Kook, Latto",Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3
-8,Show Em (What We Can Do),Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-8,Smells Like Teen Spirit,Nirvana,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5
-8,Someday,The Strokes,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-8,Star Wars Main Title Theme/March of the Resistance (Fortnite Rearrangement),John Williams & The London Symphony Orchestra,Vocals 5,0.5,Bass 4,0.4,Lead 6,9,Drums 3,0.3
-8,Stay Alta,Estelle ft. Channel Tres,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4
-8,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone w/ Swae Lee,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3
-8,Taste,Sabrina Carpenter,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-8,The Future Me,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 6,7,Drums 7,8
-8,The Giver,Chappell Roan,Vocals 4,0.4,Bass 4,0.4,Lead 5,4,Drums 4,0.4
-8,The Imperial March (Darth Vader's Theme),John Williams & The London Symphony Orchestra,Vocals 5,7,Bass 5,8,Lead 5,10,Drums 5,4
-8,The Last Cavallard,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3
-8,Touch the Sun,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 6,2,Drums 4,0.4
-8,U Should Not Be Doing That,Amyl and The Sniffers,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4
-8,What Are You Waiting For,d4vd,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-8,When I Let the Music Play,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-8,Where My Wookiees At?,Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 7,8,Drums 5,4
-8,Who,Jimin,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-8,Wild Ones (Jessie),Jessie Murph ft. Jelly Roll,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2
-8,You Oughta Know,Alanis Morissette,Vocals 4,0.4,Bass 5,3,Lead 3,0.3,Drums 4,0.4
-9,8ths,deadmau5,Vocals 2,0.2,Bass 3,0.3,Lead 1,0.1,Drums 4,0.4
-9,ABC,Jackson 5,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4
-9,APT.,"ROSÉ, Bruno Mars",Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-9,Best of You,Foo Fighters,Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5
-9,Bonde Do Brunão,Bruno Mars,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 5,0.5
-9,Break From Toronto,PARTYNEXTDOOR,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-9,Bruno-San’s Theme Song,Bruno Mars,Vocals 3,0.3,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4
-9,Dance Therapy,Epic Games,Vocals 5,0.5,Bass 2,0.2,Lead 5,0.5,Drums 6,2
-9,Die With A Smile,"Lady Gaga, Bruno Mars",Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5
-9,Eye of the Storm,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-9,For O.X.R.!,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-9,Funny Song,Slipstream Music,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 1,0.1
-9,Ghosts 'n' Stuff,"deadmau5, Rob Swire",Vocals 2,0.2,Bass 3,0.3,Lead 2,0.2,Drums 2,0.2
-9,Gimme Chocolate!!,BABYMETAL,Vocals 4,0.4,Bass 5,0.5,Lead 7,9,Drums 6,7
-9,Go Go Power Rangers,Ron Wasserman,Vocals 3,0.3,Bass 5,0.5,Lead 7,8,Drums 5,0.5
-9,HAPPY (Day6),DAY6,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 4,0.4
-9,I'm the Visual,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 5,0.5
-9,Into the Underworld,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4
-9,Leave The Door Open,Silk Sonic,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4
-9,Let It Burn,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 5,0.5
-9,Locked Out Of Heaven,Bruno Mars,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-9,Memories,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3
-9,Monster,YOASOBI,Vocals 5,0.5,Bass 5,0.5,Lead 5,0.5,Drums 5,0.5
-9,Move,Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4
-9,Mun Ra,Sabotage & Instituto,Vocals 7,8,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3
-9,Old Town Road (Remix),Lil Nas X ft. Billy Ray Cyrus,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-9,PLAYERS,YOASOBI,Vocals 5,0.5,Bass 6,4,Lead 7,6,Drums 6,8
-9,Scary Monsters and Nice Sprites,Skrillex,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 5,0.5
-9,SLAY!,Eternxlkz,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 1,0.1
-9,Strobe (Radio Edit),deadmau5,Vocals 1,0.1,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3
-9,That's What I Like,Bruno Mars,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-9,The Zephyr Song,Red Hot Chili Peppers,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 3,0.3
-9,Your Universe,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 7,6,Drums 7,10
-10,Big Dawgs,Hanumankind ft. Kalmi,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4
-10,Bum Bum,Mr. Pig,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-10,Chyld of Dawn,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-10,Clint Eastwood,Gorillaz,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3
-10,Come Alive,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-10,DARE,Gorillaz ft. Shaun Ryder & Roses Gabor,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3
-10,End of the Earth,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-10,GIVENCHY,DUKI,Vocals 6,3,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3
-10,Interstate Love Song,Stone Temple Pilots,Vocals 2,0.2,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3
-10,Locked and Loaded,d4vd,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 5,0.5
-10,Montagem Tomada (Slowed),MXZI,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 1,0.1
-10,Move Your Feet,Junior Senior,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-10,On Melancholy Hill,Gorillaz,Vocals 3,0.3,Bass 1,0.1,Lead 4,0.4,Drums 2,0.2
-10,Pick It Up (Remix),Epic Games,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-10,Run It Up (Hanumankind),Hanumankind,Vocals 6,1,Bass 2,0.2,Lead 1,0.1,Drums 6,1
-10,Cheguei,LUDMILLA,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-10,Proibida Pra Mim (Grazon),Charlie Brown Jr.,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-10,Wildberry Lillet,Nina Chuba,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4
-10,As Alive As You Need Me To Be,Nine Inch Nails,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-10,I Feel It Coming,The Weeknd ft. Daft Punk,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4
-10,Get Lucky,Daft Punk ft. Pharrell Williams and Nile Rodgers,Vocals 4,0.4,Bass 5,0.5,Lead 5,9,Drums 4,0.4
-10,Instant Crush,Daft Punk ft. Julian Casablancas,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 2,0.2
-10,Starboy,The Weeknd ft. Daft Punk,Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 2,0.2
-10,from me to u,BABYMETAL ft. Poppy,Vocals 5,0.5,Bass 6,6,Lead 7,8,Drums 7,9
-10,Let Me Hold You,Netsky & Hybrid Minds,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 5,0.5
-11,Another Life,Motionless In White,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5
-11,Champion,Fall Out Boy,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4
-11,El Paletero,Epic Games,Vocals 5,0.5,Bass 2,0.2,Lead 5,0.5,Drums 3,0.3
-11,Friendly Fire,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-11,Gorgeous,Doja Cat,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4
-11,I Love Rock N Roll,Joan Jett & The Blackhearts,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 1,0.1
-11,In My Room,Julia Wolf,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4
-11,On and On (Remix),Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 6,5
-11,Ride,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 6,4
-11,Rocket Man,Elton John,Vocals 3,0.3,Bass 2,0.2,Lead 5,0.5,Drums 4,0.4
-11,AAAHH MEN!,Doja Cat,Vocals 6,2,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5
-11,PPAP (Pen Pineapple Apple Pen) [Long Version],Pikotaro,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-11,What's New Scooby-Doo?,Simple Plan,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4
-11,OIIA OIIA (Spinning Cat),W&W,Vocals 6,4,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5
-11,Shelter,"Porter Robinson, Madeon",Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 5,0.5
-11,The Simpsons Main Title Theme,Danny Elfman,Vocals 6,4,Bass 2,0.2,Lead 7,3,Drums 6,4
+,Title,Artist,Vocals,,Bass,,Lead,,Drums,,,
+1,bad guy,Billie Eilish,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+1,Bad Romance,Lady Gaga,Vocals 4,0.4,Bass 4,0.4,Lead 2,0.2,Drums 2,0.2,,
+1,Barbie Girl,Aqua,Vocals 4,0.4,Bass 4,0.4,Lead 2,0.2,Drums 4,0.4,,
+1,Basket Case,Green Day,Vocals 3,0.3,Bass 5,0.5,Lead 5,8,Drums 6,3,,
+1,Beautiful Day,U2,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+1,Believer,Imagine Dragons,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+1,Blinding Lights,The Weeknd,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+1,Brace for Chaos,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 5,7,,
+1,Buddy Holly,Weezer,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+1,Butter Barn Hoedown,Epic Games,Vocals 5,0.5,Bass 2,0.2,Lead 5,0.5,Drums 3,0.3,,
+1,Cake By The Ocean,DNCE,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+1,Can't Feel My Face,The Weeknd,Vocals 4,0.4,Bass 4,0.4,Lead 1,0.1,Drums 1,0.1,,
+1,Counting Stars,OneRepublic,Vocals 5,2,Bass 2,0.2,Lead 5,7,Drums 4,0.4,,
+1,Cradles,Sub Urban,Vocals 2,0.2,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+1,Dirty Little Secret,The All-American Rejects,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+1,Dog Days Are Over,Florence + The Machine,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+1,emo girl,mgk ft. WILLOW,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+1,Flickering Flame,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 5,0.5,Drums 5,2,,
+1,Flowers,Miley Cyrus,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 3,0.3,,
+1,Gangnam Style,PSY,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5,,
+1,get him back!,Olivia Rodrigo,Vocals 5,3,Bass 2,0.2,Lead 4,0.4,Drums 4,6,,
+1,Go With The Flow,Queens of the Stone Age,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 5,6,,
+1,good 4 u,Olivia Rodrigo,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 5,6,,
+1,Heartbreaker,Pat Benatar,Vocals 4,0.4,Bass 2,5,Lead 5,6,Drums 5,7,,
+1,Heat Waves,Glass Animals,Vocals 4,0.4,Bass 1,0.1,Lead 5,0.5,Drums 4,0.4,,
+1,Highway Tune,Greta van Fleet,Vocals 4,0.4,Bass 3,0.3,Lead 6,6,Drums 4,0.4,,
+1,Hold Me Closer,Elton John & Britney Spears,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3,,
+1,i,Kendrick Lamar,Vocals 7,2,Bass 7,3,Lead 4,0.4,Drums 6,5,,
+1,I Still Haven't Found What I'm Looking For,U2,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+1,Into You,Ariana Grande,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+1,Less Than,Nine Inch Nails,Vocals 2,0.2,Bass 3,0.3,Lead 5,6,Drums 5,2,,
+1,Make It Known,Epic Games,Vocals 6,1,Bass 3,0.3,Lead 3,0.3,Drums 6,5,,
+1,March Of The Pigs,Nine Inch Nails,Vocals 3,0.3,Bass 5,3,Lead 5,6,Drums 7,5,,
+1,Mr. Brightside,The Killers,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 6,5,,
+1,My Songs Know What You Did in the Dark (Light Em Up),Fall Out Boy,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+1,Nothing's Alright,WitchGang,Vocals 3,0.3,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+1,OG (Future Remix),Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 5,7,,
+1,Party Rock Anthem,LMFAO ft. Lauren Bennett & GoonRock,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 5,0.5,,
+1,Poison,Bell Biv DeVoe,Vocals 5,0.5,Bass 3,0.3,Lead 1,0.1,Drums 4,6,,
+1,Pompeii,Bastille,Vocals 5,2,Bass 3,0.3,Lead 3,0.3,Drums 5,5,,
+1,Popular,"The Weeknd, Madonna & Playboi Carti",Vocals 5,0.5,Bass 1,0.1,Lead 4,0.4,Drums 5,0.5,,
+1,Return of the Tiger,Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 5,3,Drums 6,7,,
+1,Run It,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3,,
+1,Save Your Tears,The Weeknd,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 2,0.2,,
+1,Say So,Doja Cat,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 2,0.2,,
+1,Seven Nation Army,The White Stripes,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 1,0.1,,
+1,Show Them Who We Are,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 1,0.1,Drums 5,6,,
+1,Single Soon,Selena Gomez,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4,,
+1,Stitches,Shawn Mendes,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 2,0.2,,
+1,Streets Ignite,Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 5,2,,
+1,Suddenly I See,KT Tunstall,Vocals 4,0.4,Bass 3,0.3,Lead 5,4,Drums 4,0.4,,
+1,Switch Up,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+1,Take Me Higher,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 5,7,,
+1,Take My Breath,The Weeknd,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 4,0.4,,
+1,The Hand That Feeds,Nine Inch Nails,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+1,The Hills,The Weeknd,Vocals 3,0.3,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3,,
+1,The Search,NF,Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4,,
+1,Thunder,Imagine Dragons,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+1,Timeless,WitchGang,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+1,vampire,Olivia Rodrigo,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+1,Welcome to Paradise,Green Day,Vocals 3,0.3,Bass 6,5,Lead 6,8,Drums 7,7,,
+1,What Is Love,Haddaway,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+1,When I Come Around,Green Day,Vocals 3,0.3,Bass 5,0.5,Lead 3,0.3,Drums 4,0.4,,
+1,Winterfest Wish,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 5,5,,
+1,With Or Without You,U2,Vocals 2,0.2,Bass 1,0.1,Lead 4,0.4,Drums 5,0.5,,
+1,You Don't Know Me,Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 5,5,Drums 7,4,,
+1,Zombie,The Cranberries,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+2,(Don't Fear) The Reaper,Blue Öyster Cult,Vocals 3,0.3,Bass 6,3,Lead 6,3,Drums 7,7,,
+2,8-Bit Beat,Epic Games,Vocals 7,5,Bass 4,0.4,Lead 6,2,Drums 5,0.5,,
+2,All of Me (Tiësto's Birthday Treatment Remix),John Legend,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,6,,
+2,All The Small Things,blink-182,Vocals 2,0.2,Bass 2,0.2,Lead 3,0.3,Drums 5,5,,
+2,Applause,Lady Gaga,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+2,Astronaut In The Ocean,Masked Wolf,Vocals 6,2,Bass 1,0.1,Lead 1,0.1,Drums 4,7,,
+2,Best Buds,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 5,0.5,,
+2,Big Energy,Latto,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2,,
+2,Black Hole Sun,Soundgarden,Vocals 3,0.3,Bass 3,0.3,Lead 5,2,Drums 5,0.5,,
+2,Bloody Mary,Lady Gaga,Vocals 4,0.4,Bass 5,0.5,Lead 3,0.3,Drums 2,0.2,,
+2,Bloom,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4,,
+2,Born This Way,Lady Gaga,Vocals 4,0.4,Bass 5,2,Lead 5,0.5,Drums 4,0.4,,
+2,Boy's A Liar Pt. 2,PinkPantheress & Ice Spice,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+2,Breaking Me,Topic w/ A7S,Vocals 4,0.4,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3,,
+2,Bust A Move,Young MC,Vocals 6,1,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+2,Call Me Maybe,Carly Rae Jepsen,Vocals 4,0.4,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3,,
+2,Carry on Wayward Son,Kansas,Vocals 3,0.3,Bass 5,0.5,Lead 7,6,Drums 4,0.4,,
+2,Closer (Chainsmokers),The Chainsmokers ft. Halsey,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+2,Come & Go,Juice WRLD w/ Marshmello,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 6,4,,
+2,Don't You Worry Child,Swedish House Mafia ft. John Martin,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+2,Down with the Sickness,Disturbed,Vocals 4,0.4,Bass 5,0.5,Lead 5,6,Drums 5,2,,
+2,Ella Baila Sola,"Eslabon Armado, Peso Pluma",Vocals 4,0.4,Bass 6,6,Lead 6,6,Drums 3,0.3,,
+2,Everlong,Foo Fighters,Vocals 3,0.3,Bass 4,5,Lead 4,6,Drums 7,9,,
+2,Eyes Closed,Imagine Dragons,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 4,4,,
+2,Feel Good Inc,Gorillaz,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+2,Feel It Still,Portugal. The Man,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+2,Firework,Katy Perry,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+2,High Hopes,Panic! At The Disco,Vocals 5,2,Bass 4,0.4,Lead 3,0.3,Drums 5,4,,
+2,Hysteria,Muse,Vocals 3,0.3,Bass 6,4,Lead 6,2,Drums 5,0.5,,
+2,I Think I'm OKAY,"mgk, YUNGBLUD, Travis Barker",Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+2,I Wanna Get Better,Bleachers,Vocals 5,0.5,Bass 4,0.4,Lead 6,7,Drums 5,0.5,,
+2,I Wish,Skee-Lo,Vocals 6,2,Bass 5,0.5,Lead 3,0.3,Drums 2,0.2,,
+2,It Takes Two,Rob Base & DJ EZ Rock,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+2,Just A Girl,No Doubt,Vocals 3,0.3,Bass 4,0.4,Lead 5,3,Drums 4,0.4,,
+2,Just Dance,Lady Gaga ft. Colby O'Donis,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 1,0.1,,
+2,Kids,MGMT,Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+2,Like A G6,Far East Movement ft. The Cataracs & Dev,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 5,6,,
+2,Lucid Dreams,Juice WRLD,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+2,MakeDamnSure,Taking Back Sunday,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+2,Me Too,Meghan Trainor,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 5,3,,
+2,Mi Gente,J. Balvin & Willy William,Vocals 5,2,Bass 1,0.1,Lead 1,0.1,Drums 5,0.5,,
+2,Misery Business,Paramore,Vocals 5,0.5,Bass 5,0.5,Lead 6,4,Drums 6,4,,
+2,Mood,24kGoldn ft. iann dior,Vocals 5,2,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+2,Moves Like Jagger,Maroon 5 ft. Christina Aguilera,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+2,Numb,Linkin Park,Vocals 3,0.3,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+2,Paint The Town Red,Doja Cat,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+2,Poker Face,Lady Gaga,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 2,0.2,,
+2,Rain On Me,Lady Gaga & Ariana Grande,Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+2,Ride Wit Me,Nelly ft. City Spud,Vocals 6,1,Bass 2,0.2,Lead 4,7,Drums 5,6,,
+2,Roses (Imanbek Remix),SAINt JHN,Vocals 4,0.4,Bass 2,0.2,Lead 1,0.1,Drums 4,0.4,,
+2,Sandstorm,Darude,Vocals 5,3,Bass 6,7,Lead 6,4,Drums 5,4,,
+2,Santeria,Sublime,Vocals 4,0.4,Bass 5,0.5,Lead 5,0.5,Drums 5,8,,
+2,Scenario,A Tribe Called Quest ft. Leaders Of The New School,Vocals 6,2,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+2,Shivers,Ed Sheeran,Vocals 5,3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+2,So What,P!nk,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+2,Song 2,Blur,Vocals 2,0.2,Bass 3,0.3,Lead 4,4,Drums 4,3,,
+2,Stupid Love,Lady Gaga,Vocals 4,0.4,Bass 5,6,Lead 1,0.1,Drums 4,0.4,,
+2,Sucker,Jonas Brothers,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 5,6,,
+2,Super Freak,Rick James,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+2,Surround Sound,JID ft. 21 Savage & Baby Tate,Vocals 7,2,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+2,Swim Free,Epic Games,Vocals 5,5,Bass 4,0.4,Lead 5,3,Drums 5,6,,
+2,t r a n s p a r e n t s o u l,WILLOW ft. Travis Barker,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 6,7,,
+2,The Edge of Glory,Lady Gaga,Vocals 3,0.3,Bass 2,0.2,Lead 6,2,Drums 3,0.3,,
+2,The Hunting Ground,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 5,3,,
+2,The Middle (Jimmy),Jimmy Eat World,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+2,The Middle (Zedd),"Zedd, Maren Morris & Grey",Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5,,
+2,The Way Life Goes,Lil Uzi Vert ft. Oh Wonder,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+2,What I Got,Sublime,Vocals 5,0.5,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4,,
+2,What's My Age Again?,blink-182,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 5,0.5,,
+2,WHATS POPPIN,Jack Harlow,Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 4,7,,
+2,Wolves,Selena Gomez w/Marshmello,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 4,3,,
+2,Woman,Doja Cat,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 5,4,,
+2,X Gon' Give It To Ya,DMX,Vocals 6,1,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+2,XO Tour Llif3,Lil Uzi Vert,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4,,
+2,YOU DON'T KNOW WHAT YOU'VE GOT,blink-182,Vocals 2,0.2,Bass 3,0.3,Lead 3,0.3,Drums 6,6,,
+2,You're All Mine,Epic Games,Vocals 4,0.4,Bass 5,0.5,Lead 6,3,Drums 6,4,,
+2,Your Love (9pm),"ATB, Topic, A7S",Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+3,all the good girls go to hell,Billie Eilish,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 5,3,,
+3,Bandit,Don Toliver,Vocals 5,3,Bass 2,0.2,Lead 3,0.3,Drums 4,4,,
+3,Before I Forget,Slipknot,Vocals 3,0.3,Bass 5,6,Lead 6,8,Drums 6,8,,
+3,Beggin',Måneskin,Vocals 5,0.5,Bass 4,0.4,Lead 5,2,Drums 6,5,,
+3,Better Now,Post Malone,Vocals 4,0.4,Bass 2,0.2,Lead 3,3,Drums 4,5,,
+3,Blitzkrieg Bop,Ramones,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+3,Breed,Nirvana,Vocals 3,0.3,Bass 5,0.5,Lead 6,6,Drums 5,5,,
+3,Bring Me To Life,Evanescence,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5,,
+3,Bulls On Parade,Rage Against The Machine,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5,,
+3,Cantina Band,John Williams & The London Symphony Orchestra,Vocals 6,7,Bass 5,0.5,Lead 6,5,Drums 6,6,,
+3,Change,Epic Games,Vocals 4,0.4,Bass 5,0.5,Lead 7,4,Drums 5,0.5,,
+3,Changes,2Pac ft. Talent,Vocals 6,1,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+3,Cheap Thrills,Sia ft. Sean Paul,Vocals 5,2,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4,,
+3,CHIHIRO,Billie Eilish,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4,,
+3,Circles,Post Malone,Vocals 2,0.2,Bass 2,0.2,Lead 4,0.4,Drums 1,0.1,,
+3,Creatures In Heaven,Glass Animals,Vocals 3,0.3,Bass 1,0.1,Lead 4,0.4,Drums 4,0.4,,
+3,Dragula,Rob Zombie,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+3,Find the Fury,Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 3,0.3,Drums 5,0.5,,
+3,Fire and Steel,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 5,3,Drums 6,4,,
+3,Friday I'm In Love,The Cure,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+3,Fuel,Metallica,Vocals 4,0.4,Bass 5,7,Lead 6,8,Drums 5,4,,
+3,Get Low,Lil Jon & The East Side Boyz ft. Ying Yang Twins,Vocals 6,3,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2,,
+3,Give Me Everything,"Pitbull ft. Ne-Yo, Afrojack & Nayer",Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+3,Hail To The King,Avenged Sevenfold,Vocals 2,0.2,Bass 2,0.2,Lead 7,4,Drums 2,0.2,,
+3,Happier Than Ever - Edit,Billie Eilish,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+3,Heathens,Twenty One Pilots,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+3,I Had Some Help,Post Malone ft. Morgan Wallen,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+3,Killing In The Name,Rage Against The Machine,Vocals 5,0.5,Bass 5,7,Lead 5,8,Drums 6,8,,
+3,Kiss Me More,Doja Cat ft. SZA,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+3,Lord of the Wasteland,Epic Games,Vocals 3,0.3,Bass 5,3,Lead 5,3,Drums 5,5,,
+3,Lovin On Me,Jack Harlow,Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3,,
+3,LUNCH,Billie Eilish,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+3,Maps,Maroon 5,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+3,Master of Puppets,Metallica,Vocals 3,0.3,Bass 7,8,Lead 7,9,Drums 6,6,,
+3,my ex's best friend,mgk & blackbear,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,8,,
+3,Next Semester,Twenty One Pilots,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 6,6,,
+3,Oxytocin,Billie Eilish,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+3,Pea Like Me,Epic Games,Vocals 7,3,Bass 3,0.3,Lead 5,0.5,Drums 5,7,,
+3,positions,Ariana Grande,Vocals 5,0.5,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3,,
+3,Ruby Soho,Rancid,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+3,Runaway,WitchGang,Vocals 5,0.5,Bass 1,0.1,Lead 5,0.5,Drums 5,0.5,,
+3,Sabotage,Beastie Boys,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3,,
+3,Savage,Megan Thee Stallion,Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3,,
+3,Side To Side,Ariana Grande ft. Nicki Minaj,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 5,7,,
+3,Silly Bros,Epic Games,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+3,Starships,Nicki Minaj,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 3,0.3,,
+3,Stressed Out,Twenty One Pilots,Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+3,Stronger (What Doesn't Kill You),Kelly Clarkson,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2,,
+3,Sweet Victory (Epic Games),Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2,,
+3,the boy is mine,Ariana Grande,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+3,THE DINER,Billie Eilish,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+3,Therefore I Am,Billie Eilish,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 2,0.2,,
+3,This Is How We Do It,Montell Jordan,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+3,Toxicity,System Of A Down,Vocals 3,0.3,Bass 5,7,Lead 5,8,Drums 6,3,,
+3,"yes, and?",Ariana Grande,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+3,Youngblood,5 Seconds of Summer,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+4,24K Magic,Bruno Mars,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3,,
+4,abcdefu,GAYLE,Vocals 3,0.3,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2,,
+4,Ain't No Rest For The Wicked,Cage The Elephant,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+4,All The Stars,Kendrick Lamar ft. SZA,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+4,Battery,Metallica,Vocals 4,0.4,Bass 5,3,Lead 7,9,Drums 7,9,,
+4,Black Beatles,Rae Sremmurd ft. Gucci Mane,Vocals 4,0.4,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4,,
+4,Blueberry Faygo,Lil Mosey,Vocals 4,0.4,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+4,Bouncin' Back,Epic Games,Vocals 6,1,Bass 4,0.4,Lead 4,0.4,Drums 5,2,,
+4,Butter,BTS,Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 3,0.3,,
+4,Can't Stop The Feeling!,Justin Timberlake,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+4,DÁKITI,Bad Bunny and Jhayco,Vocals 5,4,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2,,
+4,Day 'N' Nite,Kid Cudi,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+4,Dreamer,Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 4,0.4,Drums 7,5,,
+4,Dynamite (BTS),BTS,Vocals 5,2,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2,,
+4,Enter Sandman,Metallica,Vocals 3,0.3,Bass 4,0.4,Lead 6,4,Drums 5,0.5,,
+4,Everybody Falls (Chill Mix),Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,6,,
+4,Fade to Black,Metallica,Vocals 2,0.2,Bass 5,8,Lead 6,5,Drums 6,6,,
+4,For Whom The Bell Tolls,Metallica,Vocals 3,0.3,Bass 4,0.4,Lead 5,4,Drums 3,0.3,,
+4,Gimme The Light,Sean Paul,Vocals 6,2,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+4,Hey Brother,Avicii,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+4,Holiday,Green Day,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+4,Hollaback Girl,Gwen Stefani,Vocals 2,0.5,Bass 1,0.1,Lead 1,0.1,Drums 4,0.2,,
+4,HUMBLE.,Kendrick Lamar,Vocals 4,0.4,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+4,Inferno Island (Molten Mix),Epic Games,Vocals 1,0.1,Bass 4,0.4,Lead 4,0.4,Drums 5,5,,
+4,Let You Down,NF,Vocals 6,2,Bass 1,0.1,Lead 1,0.1,Drums 4,8,,
+4,Lux Æterna,Metallica,Vocals 3,0.3,Bass 5,4,Lead 6,6,Drums 6,3,,
+4,Never Back Down,NickEh30,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 5,8,,
+4,Nothing Else Matters,Metallica,Vocals 3,0.3,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4,,
+4,One,Metallica,Vocals 3,0.3,Bass 7,8,Lead 7,10,Drums 6,5,,
+4,Panda,Desiigner,Vocals 6,3,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4,,
+4,Paradise City,Guns N' Roses,Vocals 5,0.5,Bass 6,5,Lead 7,10,Drums 5,4,,
+4,Ride the Lightning,Metallica,Vocals 3,0.3,Bass 7,9,Lead 7,9,Drums 7,7,,
+4,S.O.M.P.,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 7,7,Drums 5,2,,
+4,Sad But True,Metallica,Vocals 3,0.3,Bass 4,0.4,Lead 6,3,Drums 5,0.5,,
+4,Seek & Destroy,Metallica,Vocals 3,0.3,Bass 6,7,Lead 7,8,Drums 5,5,,
+4,Sexy And I Know It,LMFAO,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 2,0.2,,
+4,Sky Surfer (Neon Rush Remix),Epic Games,Vocals 4,0.4,Bass 6,6,Lead 5,3,Drums 6,4,,
+4,Sweet Child O' Mine,Guns N' Roses,Vocals 3,0.3,Bass 4,0.4,Lead 6,4,Drums 4,0.4,,
+4,The Boys Are Back In Town,Thin Lizzy,Vocals 4,0.4,Bass 5,8,Lead 5,7,Drums 4,0.4,,
+4,The Final Countdown,Europe,Vocals 2,0.2,Bass 5,3,Lead 6,6,Drums 4,0.4,,
+4,The Night Porter,Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 3,0.3,,
+4,The Unforgiven,Metallica,Vocals 3,0.3,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3,,
+4,Tití Me Preguntó,Bad Bunny,Vocals 6,7,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+4,Too Sweet,Hozier,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 5,6,,
+4,Unsainted,Slipknot,Vocals 5,0.5,Bass 5,3,Lead 5,4,Drums 7,10,,
+4,Uptown Funk,Mark Ronson ft. Bruno Mars,Vocals 5,0.5,Bass 5,0.5,Lead 3,0.3,Drums 4,0.4,,
+4,Walk Em Down,NLE Choppa ft. Roddy Ricch,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+4,We Like To Party! (The Vengabus),Vengaboys,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+4,Welcome To The Jungle,Guns N' Roses,Vocals 4,0.4,Bass 5,2,Lead 6,5,Drums 5,0.5,,
+4,Wherever I May Roam,Metallica,Vocals 3,0.3,Bass 3,0.3,Lead 6,6,Drums 4,0.4,,
+4,Would?,Alice In Chains,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,4,,
+5,American Idiot,Green Day,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,3,,
+5,Apple,Charli xcx,Vocals 3,0.3,Bass 4,0.4,Lead 5,0.5,Drums 3,0.3,,
+5,Better Off Alone,Alice Deejay,Vocals 1,0.1,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+5,Beyond the Flame,Epic Games,Vocals 3,0.3,Bass 5,5,Lead 7,10,Drums 7,8,,
+5,Big Poppa,The Notorious B.I.G.,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+5,Boulevard of Broken Dreams,Green Day,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+5,Broccoli,DRAM ft. Lil Yachty,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+5,bury a friend,Billie Eilish,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+5,CAIRO,"Karol G, Ovy On The Drums",Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 4,0.4,,
+5,Don't Let Me Down,The Chainsmokers ft. Daya,Vocals 2,0.2,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+5,Dynamite (Taio),Taio Cruz,Vocals 3,0.3,Bass 3,0.3,Lead 6,9,Drums 3,0.3,,
+5,Espresso,Sabrina Carpenter,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 2,0.2,,
+5,Feather,Sabrina Carpenter,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+5,Fell On Black Days,Soundgarden,Vocals 3,0.3,Bass 3,0.3,Lead 6,3,Drums 5,0.5,,
+5,Fighter,Christina Aguilera,Vocals 5,0.5,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3,,
+5,Fly,Quavo and Lenny Kravitz,Vocals 4,0.4,Bass 2,0.2,Lead 3,3,Drums 3,0.3,,
+5,For Latveria,Epic Games,Vocals 2,0.2,Bass 3,0.3,Lead 7,4,Drums 3,0.3,,
+5,Gwenpool's Multiverse,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+5,Happy (Pharrell),Pharrell Williams,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 2,0.2,,
+5,HOT TO GO!,Chappell Roan,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+5,I'm a Winner,Epic Games,Vocals 6,1,Bass 2,0.2,Lead 5,3,Drums 5,4,,
+5,I'm Not Okay (I Promise),My Chemical Romance,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,4,,
+5,In The End,Linkin Park,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 5,0.5,,
+5,Inferno Island,Epic Games,Vocals 2,0.2,Bass 5,0.5,Lead 5,0.5,Drums 6,3,,
+5,Juicy,The Notorious B.I.G.,Vocals 6,2,Bass 3,0.3,Lead 5,5,Drums 2,0.2,,
+5,Keep Poppin,Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 6,1,Drums 4,0.4,,
+5,MONTERO (Call Me By Your Name),Lil Nas X,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+5,My Oh My,Ava Max,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4,,
+5,Nightmare,Avenged Sevenfold,Vocals 3,0.3,Bass 7,6,Lead 6,5,Drums 6,10,,
+5,Nightmare's Choice,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+5,Notorious Thugs,The Notorious B.I.G.,Vocals 7,5,Bass 1,0.1,Lead 4,0.4,Drums 5,7,,
+5,Ocean Breeze Beats,Epic Games,Vocals 3,0.3,Bass 5,0.5,Lead 3,0.3,Drums 5,0.5,,
+5,OKI DOKI,Karol G,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+5,Orbital Overload,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 6,5,Drums 5,0.5,,
+5,Paradise Pulse,Epic Games,Vocals 2,0.2,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+5,PROVENZA (REMIX),Karol G ft. Tiësto,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4,,
+5,Pump Up The Jam,Technotronic,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 6,2,,
+5,QLONA,Karol G ft. Peso Pluma,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 1,0.1,,
+5,Replay,Iyaz,Vocals 5,0.5,Bass 1,0.1,Lead 4,0.4,Drums 5,5,,
+5,Say It Ain't So,Weezer,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+5,Say It Proud,Epic Games,Vocals 3,0.3,Bass 4,3,Lead 3,4,Drums 5,3,,
+5,September,"Earth, Wind & Fire",Vocals 4,0.4,Bass 4,0.4,Lead 5,3,Drums 3,0.3,,
+5,SexyBack,Justin Timberlake ft. Timbaland,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+5,Somebody Told Me,The Killers,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 5,7,,
+5,Stargazing,Myles Smith,Vocals 4,0.4,Bass 1,0.1,Lead 4,0.4,Drums 2,0.2,,
+5,Stick Season,Noah Kahan,Vocals 5,0.5,Bass 5,0.5,Lead 4,0.4,Drums 1,0.1,,
+5,Take Over Control,Afrojack ft. Eva Simmons,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+5,The Business,Tiësto,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+5,The Claw,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4,,
+5,The Nights,Avicii,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+5,The Sound of Silence,Disturbed,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 1,0.1,,
+5,The Spins,"Mac Miller, Empire of the Sun",Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 2,0.2,,
+5,Toxic,Britney Spears,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2,,
+5,Tusa,Karol G ft. Nicki Minaj,Vocals 6,1,Bass 2,0.2,Lead 1,0.1,Drums 1,0.1,,
+5,Undone - The Sweater Song,Weezer,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+5,Unholy,Sam Smith w/ Kim Petras,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 2,0.2,,
+5,Way Too Fast,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 5,0.5,,
+5,What Do You Mean?,Justin Bieber,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 2,0.2,,
+5,"Whenever, Wherever",Shakira,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+6,Africa,Toto,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 3,6,,
+6,All Eyez On Me,2Pac ft. Big Syke,Vocals 6,2,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+6,All I Do Is Win,"DJ Khaled ft. T-Pain, Ludacris, Snoop Dogg & Rick Ross",Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+6,All I Want For Christmas Is You,Mariah Carey,Vocals 6,2,Bass 4,0.4,Lead 5,3,Drums 4,0.4,,
+6,Armed And Dangerous,Juice WRLD,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+6,Ballin',Mustard ft. Roddy Ricch,Vocals 6,3,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+6,Bang Bang,"Jessie J, Nicki Minaj, Ariana Grande",Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 5,0.5,,
+6,Barbarian,Juice WRLD,Vocals 6,2,Bass 1,0.1,Lead 4,0.4,Drums 5,8,,
+6,Beautiful,Snoop Dogg ft. Pharrell & Uncle Charlie Wilson,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+6,Beautiful Things,Benson Boone,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+6,BIRDS OF A FEATHER,Billie Eilish,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+6,Bones,Imagine Dragons,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+6,Bounce Back,Big Sean,Vocals 6,2,Bass 2,0.2,Lead 3,0.3,Drums 5,9,,
+6,Break The Curse,Epic Games,Vocals 6,1,Bass 5,0.5,Lead 6,9,Drums 6,3,,
+6,Bunny Bounce (Murda Beatz Remix),Epic Games ft. Murda Beatz,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+6,Californication,Red Hot Chili Peppers,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+6,Cat's Prowl,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 6,6,,
+6,Centuries,Fall Out Boy,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 2,0.2,,
+6,Crank That (Soulja Boy),Soulja Boy Tell 'Em,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+6,Dancing in the Flames,The Weeknd,Vocals 4,0.4,Bass 4,0.4,Lead 6,3,Drums 5,0.5,,
+6,Demons,Imagine Dragons,Vocals 2,0.2,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+6,Disease,Lady Gaga,Vocals 3,0.3,Bass 3,0.3,Lead 4,5,Drums 3,0.3,,
+6,Drop It Like It's Hot,Snoop Dogg ft. Pharrell,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 1,0.1,,
+6,Empty Out Your Pockets,Juice WRLD,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+6,Everybody (Backstreet's Back),Backstreet Boys,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+6,Fat Lip,Sum 41,Vocals 5,0.5,Bass 4,0.4,Lead 5,4,Drums 4,0.4,,
+6,Fireball,Pitbull ft. John Ryan,Vocals 6,1,Bass 4,0.4,Lead 4,4,Drums 3,0.3,,
+6,For The Night,Pop Smoke w/ Lil Baby & DaBaby,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+6,FTCU,Nicki Minaj,Vocals 4,0.4,Bass 2,0.2,Lead 1,0.1,Drums 4,8,,
+6,Get Busy,Sean Paul,Vocals 4,4,Bass 1,0.1,Lead 4,0.4,Drums 3,5,,
+6,Ghost,Justin Bieber,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 2,0.2,,
+6,Give It Away,Red Hot Chili Peppers,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5,,
+6,Hey Ya!,Outkast,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 1,0.1,,
+6,Hips Don't Lie,Shakira ft. Wyclef Jean,Vocals 5,3,Bass 2,0.2,Lead 5,3,Drums 4,0.4,,
+6,In Ha Mood,Ice Spice,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+6,Industry Baby,Lil Nas X ft. Jack Harlow,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4,,
+6,Kryptonite,3 Doors Down,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+6,Larry's Place,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 6,9,Drums 6,5,,
+6,Lean Back,Terror Squad ft. Remy & Fat Joe,Vocals 6,1,Bass 1,0.1,Lead 4,0.4,Drums 2,0.2,,
+6,Lean Wit Me,Juice WRLD,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+6,Limitless (Murda Beatz Remix),Epic Games ft. Murda Beatz,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 5,4,,
+6,Lonely Boy,The Black Keys,Vocals 2,0.2,Bass 1,0.1,Lead 4,0.4,Drums 4,0.4,,
+6,Magenta Ride,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4,,
+6,Mambo No. 5 (A Little Bit of...),Lou Bega,Vocals 5,0.5,Bass 1,0.1,Lead 4,0.4,Drums 4,7,,
+6,MILLION DOLLAR BABY,Tommy Richman,Vocals 5,0.5,Bass 4,0.4,Lead 2,0.2,Drums 3,0.3,,
+6,My House,Flo Rida,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2,,
+6,NIGHT DANCER,imase,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 5,3,,
+6,Night Rose's Song,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 3,7,Drums 6,7,,
+6,Oh Shhh...,Ice Spice ft. Travis Scott,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 5,8,,
+6,Radioactive,Imagine Dragons,Vocals 2,0.2,Bass 5,6,Lead 3,0.3,Drums 2,0.2,,
+6,Regulate,Warren G ft. Nate Dogg,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+6,Right Round,"Flo Rida, Kesha",Vocals 5,0.5,Bass 1,0.1,Lead 5,0.5,Drums 3,0.3,,
+6,Robbery,Juice WRLD,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+6,Run It Up (Epic Games),Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,5,,
+6,Sizzlin' Sunshine,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,6,,
+6,Snow (Hey Oh),Red Hot Chili Peppers,Vocals 4,0.4,Bass 4,0.4,Lead 6,8,Drums 3,0.3,,
+6,Spies! (Marshmello Remix),Epic Games ft. Marshmello,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,6,,
+6,Spies! (Murda Beatz Remix),Epic Games ft. Murda Beatz,Vocals 6,2,Bass 1,0.1,Lead 5,3,Drums 4,9,,
+6,"Sugar, We're Goin Down",Fall Out Boy,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,4,,
+6,Super Bass,Nicki Minaj,Vocals 6,1,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+6,Take On Me,a-ha,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,8,,
+6,The Brave,YOASOBI,Vocals 6,1,Bass 6,3,Lead 7,4,Drums 6,5,,
+6,The Diary Of Jane,Breaking Benjamin,Vocals 3,0.3,Bass 5,0.5,Lead 4,0.4,Drums 6,2,,
+6,"This Ain't A Scene, It's An Arms Race",Fall Out Boy,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,5,,
+6,Tropical Heat,Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 5,4,Drums 6,7,,
+6,Tubthumping,Chumbawamba,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 5,8,,
+6,Turn Up,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+6,Walk This Way,Run DMC ft. Aerosmith,Vocals 5,0.5,Bass 2,0.2,Lead 5,3,Drums 3,0.3,,
+6,Whine Up,Kat DeLuna ft. Elephant Man,Vocals 5,2,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+6,Wild Ones (Flo Rida),Flo Rida ft. Sia,Vocals 5,2,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+6,Wishing Well,Juice WRLD,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+6,"Young, Wild & Free",Snoop Dogg & Wiz Khalifa ft. Bruno Mars,Vocals 6,1,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+7,Adam's Song,blink-182,Vocals 2,0.2,Bass 4,4,Lead 3,0.3,Drums 5,4,,
+7,Ain't It Fun,Paramore,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 4,0.4,,
+7,Airplanes,B.o.B. ft. Hayley Williams,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+7,Beauty and a Beat,Justin Bieber ft. Nicki Minaj,Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+7,Bling-Bang-Bang-Born,Creepy Nuts,Vocals 7,4,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+7,Built Together,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 6,2,Drums 3,0.3,,
+7,Cherry Cordial,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3,,
+7,Closer (Ne-Yo),Ne-Yo,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5,,
+7,Crimson Barony,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 5,3,Drums 7,9,,
+7,Daisy 2.0,Ashnikko ft. Hatsune Miku,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,3,,
+7,Decade,Dixie Flatline ft. Hatsune Miku,Vocals 5,0.5,Bass 3,0.3,Lead 4,9,Drums 3,0.3,,
+7,Dexting,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 6,6,,
+7,Don't Cross Me,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 5,5,,
+7,Faint,Linkin Park,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+7,Fell In Love With A Girl,The White Stripes,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+7,First Person,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+7,Gasolina,Daddy Yankee,Vocals 6,2,Bass 2,0.2,Lead 5,8,Drums 4,8,,
+7,Godzilla,Blue Öyster Cult,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4,,
+7,I Want It That Way,Backstreet Boys,Vocals 3,0.3,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2,,
+7,I Write Sins Not Tragedies,Panic! At The Disco,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+7,IDOL,YOASOBI,Vocals 6,1,Bass 5,0.5,Lead 6,3,Drums 7,9,,
+7,Insane in the Brain,Cypress Hill,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2,,
+7,Last Resort (2020),Papa Roach,Vocals 4,0.4,Bass 3,0.3,Lead 5,3,Drums 5,3,,
+7,Lose Control,Teddy Swims,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+7,Love Don't Cost A Thing,Jennifer Lopez,Vocals 5,2,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5,,
+7,M@GICAL☆CURE! LOVE SHOT!,SAWTOWNE ft. Hatsune Miku,Vocals 6,2,Bass 5,0.5,Lead 7,8,Drums 6,6,,
+7,Melt,ryo (supercell) ft. Hatsune Miku,Vocals 4,0.4,Bass 5,4,Lead 6,3,Drums 6,8,,
+7,MIA,Bad Bunny & Drake,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4,,
+7,Miku,"Anamanaguchi, Hatsune Miku",Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+7,Never Gonna Give You Up,Rick Astley,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+7,No Scrubs,TLC,Vocals 6,1,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+7,Not Without a Fight,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+7,On The Floor,Jennifer Lopez ft. Pitbull,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+7,Overcompensate,Twenty One Pilots,Vocals 5,2,Bass 4,0.4,Lead 5,4,Drums 6,3,,
+7,Party Like A Rock Star,Shop Boyz,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+7,Pumped Up Kicks,Foster The People,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,4,,
+7,Roar,Katy Perry,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+7,Runamok,Tasty Bois (ft. Backchat),Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 5,0.5,,
+7,Short Skirt/Long Jacket,Cake,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3,,
+7,Somebody That I Used To Know,Gotye ft. Kimbra,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 5,3,,
+7,Sour 'n Sweet,Epic Games,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 5,3,,
+7,Stacy's Mom,Fountains of Wayne,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+7,Still Into You,Paramore,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,3,,
+7,Takaneno Hanakosan,back number,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 5,3,,
+7,The Emptiness Machine,Linkin Park,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+7,The Pretender,Foo Fighters,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,5,,
+7,The Way I Are,Timbaland ft. Keri Hilson & D.O.E.,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2,,
+7,Through the Fire and Flames,DragonForce,Vocals 3,0.3,Bass 6,9,Lead 7,12,Drums 7,10,,
+7,Up From The Bottom,Linkin Park,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+7,Welcome Home,Coheed and Cambria,Vocals 3,0.3,Bass 5,0.5,Lead 5,3,Drums 5,3,,
+7,Who Let The Dogs Out,Baha Men,Vocals 6,2,Bass 3,0.3,Lead 4,0.4,Drums 5,7,,
+7,Work Work,Britney Spears,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+7,World Is Mine,ryo (supercell) ft. Hatsune Miku,Vocals 5,0.5,Bass 5,3,Lead 5,2,Drums 6,4,,
+7,Yoru Ni Kakeru,YOASOBI,Vocals 6,1,Bass 6,3,Lead 7,5,Drums 6,3,,
+8,2055,Sleepy Hallow,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 1,0.1,,
+8,A Bar Song,Shaboozey,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+8,afraid,2hollis ft. Nate Sib,Vocals 5,0.5,Bass 2,0.2,Lead 6,8,Drums 3,0.3,,
+8,Alien Boy,Oliver Tree,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+8,All My People,Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+8,Basic Being Basic,Djo,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+8,Bed Chem,Sabrina Carpenter,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+8,Blame Brett,The Beaches,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+8,C.R.E.A.M. (Cash Rules Everything Around Me),Wu-Tang Clan,Vocals 5,2,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+8,Chrome Dome (Fortnite Rearrangement),John Williams,Vocals 5,3,Bass 4,0.4,Lead 7,7,Drums 3,0.3,,
+8,Dark Horse,Katy Perry ft. Juicy J,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+8,Dream On,Aerosmith,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 2,0.2,,
+8,Free Bird,Lynyrd Skynyrd,Vocals 2,0.2,Bass 7,9,Lead 7,9,Drums 6,8,,
+8,"Good Luck, Babe!",Chappell Roan,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+8,Heavy,The Marías,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+8,Hot In Herre,Nelly,Vocals 6,1,Bass 1,0.1,Lead 1,0.1,Drums 5,2,,
+8,if u think i'm pretty,Artemas,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2,,
+8,Infinite Hype (DJ Skee Remix),Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 6,5,,
+8,Juno,Sabrina Carpenter,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+8,Lapti Nek (Jabba's Palace),John Williams & The London Symphony Orchestra,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5,,
+8,Liar,Jelly Roll,Vocals 3,0.3,Bass 1,0.1,Lead 4,5,Drums 3,0.3,,
+8,Livin' La Vida Loca,Ricky Martin,Vocals 5,0.5,Bass 3,0.3,Lead 5,3,Drums 5,0.5,,
+8,Magnetic,ILLIT,Vocals 4,0.4,Bass 4,0.4,Lead 6,2,Drums 4,0.4,,
+8,Make the Crowd Roar,Epic Games,Vocals 4,0.4,Bass 5,0.5,Lead 5,2,Drums 5,6,,
+8,Make You Mine,Madison Beer,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+8,Move Like the Mist,Epic Games,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+8,No Doubt,ENHYPEN,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+8,Nonsense,Sabrina Carpenter,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+8,Please Please Please,Sabrina Carpenter,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 2,0.2,,
+8,redrum,21 Savage,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+8,Seven,"Jung Kook, Latto",Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+8,Show Em (What We Can Do),Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+8,Smells Like Teen Spirit,Nirvana,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5,,
+8,Someday,The Strokes,Vocals 3,0.3,Bass 2,0.2,Lead 4,7,Drums 3,0.3,,
+8,Star Wars Main Title Theme/March of the Resistance (Fortnite Rearrangement),John Williams & The London Symphony Orchestra,Vocals 5,0.5,Bass 4,0.4,Lead 6,9,Drums 3,0.3,,
+8,Stay Alta,Estelle ft. Channel Tres,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4,,
+8,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone w/ Swae Lee,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+8,Taste,Sabrina Carpenter,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+8,The Future Me,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 6,7,Drums 7,9,,
+8,The Giver,Chappell Roan,Vocals 4,0.4,Bass 4,0.4,Lead 5,4,Drums 4,0.4,,
+8,The Imperial March (Darth Vader's Theme),John Williams & The London Symphony Orchestra,Vocals 5,7,Bass 5,8,Lead 5,10,Drums 5,4,,
+8,The Last Cavallard,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 3,0.3,,
+8,Touch the Sun,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 6,2,Drums 4,0.4,,
+8,U Should Not Be Doing That,Amyl and The Sniffers,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4,,
+8,What Are You Waiting For,d4vd,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+8,When I Let the Music Play,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+8,Where My Wookiees At?,Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 7,8,Drums 5,4,,
+8,Who,Jimin,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+8,Wild Ones (Jessie),Jessie Murph ft. Jelly Roll,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2,,
+8,You Oughta Know,Alanis Morissette,Vocals 4,0.4,Bass 5,3,Lead 3,0.3,Drums 4,0.4,,
+9,8ths,deadmau5,Vocals 2,0.2,Bass 3,5,Lead 1,0.1,Drums 4,0.4,,
+9,ABC,Jackson 5,Vocals 5,2,Bass 3,0.3,Lead 2,0.2,Drums 4,0.4,,
+9,APT.,"ROSÉ, Bruno Mars",Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+9,Best of You,Foo Fighters,Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 5,2,,
+9,Bonde Do Brunão,Bruno Mars,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 5,4,,
+9,Break From Toronto,PARTYNEXTDOOR,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,4,,
+9,Bruno-San’s Theme Song,Bruno Mars,Vocals 3,0.3,Bass 3,0.3,Lead 5,4,Drums 4,0.4,,
+9,Dance Therapy,Epic Games,Vocals 5,0.5,Bass 2,0.2,Lead 5,0.5,Drums 6,2,,
+9,Die With A Smile,"Lady Gaga, Bruno Mars",Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,5,,
+9,Eye of the Storm,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+9,For O.X.R.!,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,5,,
+9,Funny Song,Slipstream Music,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 1,0.1,,
+9,Ghosts 'n' Stuff,"deadmau5, Rob Swire",Vocals 2,0.2,Bass 3,0.3,Lead 2,0.2,Drums 2,0.2,,
+9,Gimme Chocolate!!,BABYMETAL,Vocals 4,0.4,Bass 5,4,Lead 7,9,Drums 6,7,,
+9,Go Go Power Rangers,Ron Wasserman,Vocals 3,0.3,Bass 5,2,Lead 7,8,Drums 5,7,,
+9,HAPPY (Day6),DAY6,Vocals 4,0.4,Bass 5,3,Lead 4,0.4,Drums 4,0.4,,
+9,I'm the Visual,Epic Games,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 5,6,,
+9,Into the Underworld,Epic Games,Vocals 3,0.3,Bass 4,5,Lead 5,3,Drums 4,0.4,,
+9,Leave The Door Open,Silk Sonic,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+9,Let It Burn,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 5,4,,
+9,Locked Out Of Heaven,Bruno Mars,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+9,Memories,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3,,
+9,Monster,YOASOBI,Vocals 5,0.5,Bass 5,0.5,Lead 5,0.5,Drums 5,4,,
+9,Move,Epic Games,Vocals 5,0.5,Bass 4,0.4,Lead 5,3,Drums 4,0.4,,
+9,Mun Ra,Sabotage & Instituto,Vocals 7,8,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+9,Old Town Road (Remix),Lil Nas X ft. Billy Ray Cyrus,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 4,9,,
+9,PLAYERS,YOASOBI,Vocals 5,0.5,Bass 6,4,Lead 7,6,Drums 6,8,,
+9,Scary Monsters and Nice Sprites,Skrillex,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 5,7,,
+9,SLAY!,Eternxlkz,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 1,0.1,,
+9,Strobe (Radio Edit),deadmau5,Vocals 1,0.1,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+9,That's What I Like,Bruno Mars,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+9,The Zephyr Song,Red Hot Chili Peppers,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 3,0.3,,
+9,Your Universe,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 7,6,Drums 7,10,,
+10,As Alive As You Need Me To Be,Nine Inch Nails,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+10,Big Dawgs,Hanumankind ft. Kalmi,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,0.4,,
+10,Bum Bum,Mr. Pig,Vocals 5,4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+10,Cheguei,LUDMILLA,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+10,Chyld of Dawn,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 5,4,,
+10,Clint Eastwood,Gorillaz,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+10,Come Alive,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,3,,
+10,DARE,Gorillaz ft. Shaun Ryder & Roses Gabor,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 3,3,,
+10,End of the Earth,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 3,3,Drums 4,3,,
+10,from me to u,BABYMETAL ft. Poppy,Vocals 5,0.5,Bass 6,6,Lead 7,8,Drums 7,9,,
+10,Get Lucky,Daft Punk ft. Pharrell Williams and Nile Rodgers,Vocals 4,0.4,Bass 5,0.5,Lead 5,9,Drums 4,0.4,,
+10,GIVENCHY,DUKI,Vocals 6,4,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+10,I Feel It Coming,The Weeknd ft. Daft Punk,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+10,Instant Crush,Daft Punk ft. Julian Casablancas,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 2,0.2,,
+10,Interstate Love Song,Stone Temple Pilots,Vocals 2,0.2,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3,,
+10,Let Me Hold You,Netsky & Hybrid Minds,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 5,0.5,,
+10,Locked and Loaded,d4vd,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 5,2,,
+10,Montagem Tomada (Slowed),MXZI,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 1,0.1,,
+10,Move Your Feet,Junior Senior,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+10,On Melancholy Hill,Gorillaz,Vocals 3,0.3,Bass 1,0.1,Lead 4,0.4,Drums 2,0.2,,
+10,Pick It Up (Remix),Epic Games,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+10,Proibida Pra Mim (Grazon),Charlie Brown Jr.,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 5,2,,
+10,Run It Up (Hanumankind),Hanumankind,Vocals 6,1,Bass 2,0.2,Lead 1,0.1,Drums 6,1,,
+10,Starboy,The Weeknd ft. Daft Punk,Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 2,0.2,,
+10,Wildberry Lillet,Nina Chuba,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+11,AAAHH MEN!,Doja Cat,Vocals 6,2,Bass 4,0.4,Lead 4,0.4,Drums 5,5,,
+11,ACELERADA,sma$her & MXZI,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 1,0.1,,
+11,Another Life,Motionless In White,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 5,2,,
+11,Celebrate Happy,Jonas Brothers,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+11,Champion,Fall Out Boy,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+11,EARFQUAKE,"Tyler, The Creator",Vocals 4,0.4,Bass 1,0.1,Lead 5,6,Drums 2,0.2,,
+11,El Paletero,Epic Games,Vocals 5,2,Bass 2,0.2,Lead 5,2,Drums 3,0.3,,
+11,Friendly Fire,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 5,4,,
+11,Gorgeous,Doja Cat,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+11,I Love Rock N Roll,Joan Jett & The Blackhearts,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 1,0.1,,
+11,In My Room,Julia Wolf,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+11,LA CHONA,LOS TUCANES DE TIJUANA,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+11,like JENNIE,JENNIE,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 3,0.3,,
+11,OIIA OIIA (Spinning Cat),W&W,Vocals 6,4,Bass 3,0.3,Lead 4,0.4,Drums 5,5,,
+11,On and On (Remix),Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,8,Drums 6,5,,
+11,PPAP (Pen Pineapple Apple Pen) [Long Version],Pikotaro,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+11,Ride,Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 6,4,,
+11,Ring Ring Ring,"Tyler, The Creator",Vocals 5,0.5,Bass 4,0.4,Lead 3,0.3,Drums 5,0.5,,
+11,Rocket Man,Elton John,Vocals 3,0.3,Bass 2,0.2,Lead 5,0.5,Drums 4,0.4,,
+11,Shelter,"Porter Robinson, Madeon",Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 5,6,,
+11,Sticky,"Tyler, The Creator",Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 5,0.5,,
+11,The Abominable Frinkman,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4,,
+11,The Monorail Song,The Simpsons,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 5,5,,
+11,The Simpsons Main Title Theme,Danny Elfman,Vocals 6,4,Bass 2,0.2,Lead 7,3,Drums 6,4,,
+11,What's New Scooby-Doo?,Simple Plan,Vocals 3,0.3,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+12,Be Sweet,Japanese Breakfast,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+12,Black Diamond,Stratovarius,Vocals 3,0.3,Bass 7,8,Lead 7,11,Drums 7,8,,
+12,Can't Stop Me,Hits Over Time,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 5,6,,
+12,Chicken Banana,Crazy Music Channel,Vocals 1,0.1,Bass 1,0.1,Lead 4,0.4,Drums 2,0.2,,
+12,Crown Jam - Less Fallin' More Ballin',Epic Games,Vocals 5,0.5,Bass 5,0.5,Lead 5,0.5,Drums 6,7,,
+12,dashstar* VIP,Knock2,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+12,Enemy,"Imagine Dragons, JID, Arcane",Vocals 6,2,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+12,EVIL J0RDAN,Playboi Carti,Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 5,8,,
+12,Fancy Feet (Remix),Epic Games,Vocals 6,2,Bass 3,0.3,Lead 6,5,Drums 2,0.2,,
+12,future base,Kizuna AI,Vocals 4,0.4,Bass 1,0.1,Lead 4,0.4,Drums 5,8,,
+12,FUTW (Vixi Solo Version),LISA,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 6,8,,
+12,Get Jiggy,"B Jack$, ZEDDY WILL",Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 1,0.1,,
+12,Head Shot / Gas In The Truck,iShowSpeed,Vocals 5,0.5,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+12,"Hello, Morning",Kizuna AI,Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 6,6,,
+12,Illegal,PinkPantheress,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 5,5,,
+12,Iris Out,Kenshi Yonezu,Vocals 6,1,Bass 5,0.5,Lead 7,6,Drums 4,0.4,,
+12,Just A Holiday in Battlewood,Epic Games,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4,,
+12,Kill Bill,SZA,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+12,"Lights, Camera, Action",Epic Games,Vocals 5,0.5,Bass 3,0.3,Lead 5,5,Drums 4,0.4,,
+12,Manchild,Sabrina Carpenter,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4,,
+12,Mary on a Cross,Ghost,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,3,,
+12,mirai,Kizuna AI,Vocals 5,0.5,Bass 5,0.5,Lead 4,0.4,Drums 6,7,,
+12,New Woman,LISA ft. ROSALÍA,Vocals 5,0.5,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+12,No Broke Boys,Disco Lines & Tinashe,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+12,No One Noticed,The Marías,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+12,One More Time,Daft Punk,Vocals 3,0.3,Bass 2,0.2,Lead 1,0.1,Drums 4,0.4,,
+12,Ready For It,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 6,4,Drums 5,0.5,,
+12,Repeated Story,Hits Over Time,Vocals 4,0.4,Bass 1,0.1,Lead 5,0.5,Drums 6,7,,
+12,Rockstar,LISA,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 4,0.4,,
+12,Sky,Playboi Carti,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+12,SnowMix♪,Marasy ft. Hatsune Miku,Vocals 5,0.5,Bass 5,6,Lead 7,9,Drums 7,8,,
+12,Sorry,Justin Bieber,Vocals 5,0.5,Bass 2,0.2,Lead 1,0.1,Drums 5,0.5,,
+12,Survive the Night,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 7,10,Drums 7,7,,
+12,Sweet Victory (David Glen Eisley),"David Glen Eisley, Bob Kulick",Vocals 3,0.3,Bass 3,0.3,Lead 5,3,Drums 4,0.4,,
+12,The Power Of Love,Huey Lewis & The News,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2,,
+12,WANNABE,ITZY,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 5,5,,
+13,All Hail the King,Epic Games,Vocals 2,0.2,Bass 4,0.4,Lead 6,4,Drums 6,2,,
+13,BAILE INoLVIDABLE,Bad Bunny,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 5,0.5,,
+13,Beanie,Chezile,Vocals 2,0.2,Bass 1,0.1,Lead 3,0.3,Drums 1,0.1,,
+13,BIBBIDIBA,Hoshimachi Suisei,Vocals 6,3,Bass 6,2,Lead 5,3,Drums 5,5,,
+13,Clappiness,Mic Drop,Vocals 2,0.2,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4,,
+13,CRUISING TO SELF SOOTHE,Ecca Vandal,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 5,0.5,,
+13,Dance Macabre,Ghost,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+13,Dawn of a New Age,"Jay Anderson, Mikhail Galkin",Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,, 
+13,Gabriela,KATSEYE,Vocals 3,0.3,Bass 3,0.3,Lead 3,0.3,Drums 4,0.4,,
+13,I Won't Say (I'm In Love),Hercules Cast,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+13,Just Pretend,Bad Omens,Vocals 3,0.3,Bass 1,0.1,Lead 3,0.3,Drums 5,0.5,,
+13,Let the Cold Take Over,Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+13,Love Me Not,Ravyn Lenae,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+13,Make the Fishstick Pay,Epic Games,Vocals 6,2,Bass 4,0.4,Lead 6,4,Drums 6,7,,
+13,Meet Me in the Middle,L1,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+13,Mona Lisa,Mic Drop,Vocals 4,0.4,Bass 3,0.3,Lead 3,0.3,Drums 3,0.3,,
+13,Move (Adapted),"1K Phew, Lecrae",Vocals 6,2,Bass 1,0.1,Lead 1,0.1,Drums 2,0.2,,
+13,Never Meant,American Football,Vocals 2,0.2,Bass 1,0.1,Lead 4,0.4,Drums 4,6,,
+13,parents,YUNGBLUD,Vocals 5,0.5,Bass 3,0.3,Lead 2,0.2,Drums 3,0.3,,
+13,Pink Pony Club,Chappell Roan,Vocals 4,0.4,Bass 1,0.1,Lead 5,0.5,Drums 3,0.3,,
+13,Shy Girl,Haute & Freddy,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+13,So Far So Fake,Pierce The Veil,Vocals 3,0.3,Bass 4,5,Lead 5,7,Drums 5,3,,
+13,Starman,David Bowie,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 2,0.2,,
+13,Stellar Stellar,Hoshimachi Suisei,Vocals 4,0.4,Bass 4,0.4,Lead 7,11,Drums 7,8,,
+13,Sweet But Psycho,Ava Max,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+13,Today is Gonna be a Great Day,Bowling For Soup,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 5,0.5,,
+13,Tribute,Tenacious D,Vocals 6,1,Bass 4,3,Lead 5,4,Drums 4,4,,
+13,tv off,Kendrick Lamar ft. Lefty Gunplay,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+13,Zero to Hero,Hercules Cast,Vocals 6,1,Bass 5,0.5,Lead 6,3,Drums 4,0.4,,
+14,4 Raws,EsDeeKid,Vocals 5,0.5,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2,,
+14,A Thousand Miles,Vanessa Carlton,Vocals 4,0.4,Bass 3,0.3,Lead 5,0.5,Drums 5,0.5,,
+14,After Dark,Selectracks,Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+14,Back to Black,Amy Winehouse,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+14,back to friends,sombr,Vocals 3,0.3,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3,,
+14,Bazooka,Miami XO,Vocals 4,0.4,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+14,Big Feeling,BKtherula,Vocals 5,0.5,Bass 3,0.3,Lead 4,0.4,Drums 1,0.1,,
+14,"Big Guy (from ""The SpongeBob Movie: Search for SquarePants”)",Ice Spice,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4,,
+14,Blue English,"Vittorio Iannucci, Federica Capretti",Vocals 2,0.2,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3,,
+14,Century,EsDeeKid,Vocals 5,0.5,Bass 1,0.1,Lead 2,0.2,Drums 4,7,,
+14,Coral Chorus (Remix),Epic Games,Vocals 4,0.4,Bass 3,0.3,Lead 7,4,Drums 5,0.5,,
+14,DAISIES,Justin Bieber,Vocals 5,0.5,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+14,deja vu,Olivia Rodrigo,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+14,Dracula,Tame Impala,Vocals 4,0.4,Bass 2,0.2,Lead 4,0.4,Drums 3,0.3,,
+14,drop dead,Olivia Rodrigo,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+14,Earrings,Malcolm Todd,Vocals 3,0.3,Bass 3,0.3,Lead 4,5,Drums 3,0.3,,
+14,Fallen Stars,Epic Games,Vocals 5,0.5,Bass 4,4,Lead 6,6,Drums 6,7,,
+14,FLAMMABLE,Swae Lee,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+14,Folded,Kehlani,Vocals 4,0.4,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+14,Freakin' Out,Dexter and the Moonrocks,Vocals 2,0.2,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+14,From the Start,Laufey,Vocals 4,0.4,Bass 1,0.1,Lead 4,0.4,Drums 3,0.3,,
+14,He Gets Me So High,beabadoobee,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 4,0.4,,
+14,I Believe in a Thing Called Love,The Darkness,Vocals 5,0.5,Bass 3,0.3,Lead 5,0.5,Drums 4,0.4,,
+14,"I miss you, I'm sorry",Gracie Abrams,Vocals 3,0.3,Bass 1,0.1,Lead 2,0.2,Drums 2,0.2,,
+14,I Run,"HAVEN., Kaitlin Aragon",Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 5,9,,
+14,I'll Believe In Anything,Wolf Parade,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+14,I'm So ATL,Bankroll Ni,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 4,0.4,,
+14,iloveitiloveitiloveit,Bella Kay,Vocals 4,0.4,Bass 2,0.2,Lead 4,3,Drums 1,0.1,,
+14,Into Oblivion,Lamb of God,Vocals 2,0.2,Bass 6,5,Lead 6,6,Drums 7,8,,
+14,L'amour Caché,Gijs Knol,Vocals 3,0.3,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+14,Lover Girl,Laufey,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 3,0.3,,
+14,Loves Like a Lady,Anthony Harrison,Vocals 3,0.3,Bass 3,0.3,Lead 2,0.2,Drums 3,0.3,,
+14,Lucky Duck,Epic Games,Vocals 3,0.3,Bass 4,0.4,Lead 5,0.5,Drums 4,0.4,,
+14,Madwoman,Laufey,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 5,0.5,,
+14,maggots for brains,Olivia Rodrigo,Vocals 4,0.4,Bass 4,0.4,Lead 3,0.3,Drums 4,0.4,,
+14,Man I Need,Olivia Dean,Vocals 4,0.4,Bass 3,0.3,Lead 2,0.2,Drums 2,0.2,,
+14,NEVER ENOUGH,Turnstile,Vocals 3,0.3,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+14,New Heart,Crash Adams,Vocals 4,0.4,Bass 1,0.1,Lead 3,0.3,Drums 2,0.2,,
+14,NOW OR NEVER,"Tkandz, CXSPER",Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+14,PARTY OF YOUR LIFETIME,On-lyne,Vocals 4,0.4,Bass 4,0.4,Lead 4,0.4,Drums 4,0.4,,
+14,PASSO BEM SOLTO - Slowed,ATLXS,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+14,Rottweiler,EsDeeKid,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 2,4,,
+14,Silent Treatment,Freya Skye,Vocals 5,0.5,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+14,Snow on The Bluff,Evening Elephants,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 4,0.4,,
+14,Stand and Fight (Remix),Epic Games,Vocals 3,0.3,Bass 6,4,Lead 6,6,Drums 6,6,,
+14,Taxes,Geese,Vocals 2,0.2,Bass 4,0.4,Lead 4,3,Drums 5,4,,
+14,The Spirit Realm,Epic Games,Vocals 5,0.5,Bass 2,0.2,Lead 6,3,Drums 5,4,,
+14,Tough Luck,Laufey,Vocals 3,0.3,Bass 2,0.2,Lead 3,0.3,Drums 2,0.2,,
+14,Waka Waka (This Time For Africa),Shakira ft. Freshlyground,Vocals 4,0.4,Bass 4,0.4,Lead 5,0.5,Drums 3,0.3,,
+14,"Well, Whatever It Was",Joyce Manor,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 4,0.4,,
+14,WHERE IS MY HUSBAND!,RAYE,Vocals 6,1,Bass 4,0.4,Lead 3,4,Drums 6,5,,
+14,Young Black & Rich,Melly Mike,Vocals 3,0.3,Bass 1,0.1,Lead 1,0.1,Drums 3,0.3,,
+15,500lbs,Lil Tecca,Vocals 5,0.5,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+15,Dark Thoughts,Lil Tecca,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+15,Diet Pepsi,Addison Rae,Vocals 4,0.4,Bass 1,0.1,Lead 2,0.2,Drums 3,0.3,,
+15,Doot Doot (6 7),Skrilla,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 2,0.2,,
+15,Drill Dark,Alt-Life Music,Vocals 6,0.6,Bass 2,0.2,Lead 4,0.4,Drums 4,0.4,,
+15,Fame is a Gun,Addison Rae,Vocals 4,0.4,Bass 2,0.2,Lead 2,0.2,Drums 3,0.3,,
+15,Fancy,Bigger Story Music,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 4,0.4,,
+15,i walk this earth all by myself,EKKSTACY,Vocals 2,0.2,Bass 2,0.2,Lead 4,0.4,Drums 2,0.2,,
+15,lonely,speaker knockerz,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 2,0.2,,
+15,Love Me,Lil Tecca,Vocals 5,0.5,Bass 1,0.1,Lead 1,0.1,Drums 2,0.2,,
+15,Mister Papi,Bigger Story Music,Vocals 4,0.4,Bass 1,0.1,Lead 5,0.5,Drums 4,0.4,,
+15,My Sound,Almost Tomorrow,Vocals 6,0.6,Bass 1,0.1,Lead 3,0.3,Drums 3,0.3,,
+15,Ransom,Lil Tecca,Vocals 1,0.1,Bass 5,0.5,Lead 1,0.1,Drums 3,0.3,,
+15,Choosin' Texas,Ella Langley,Vocals 3,0.3,Bass 3,0.3,Lead 4,0.4,Drums 3,0.3,,
+15,Imposter Syndrome,Sidney Gish,Vocals 4,0.4,Bass 2,0.2,Lead 5,0.5,Drums 4,0.4,,
+15,One Last Breath (ATLiens Remix),ATLiens,Vocals 3,0.3,Bass 2,0.2,Lead 5,0.5,Drums 4,0.4,,
+15,Build It!,Epic Games,Vocals 3,0.3,Bass 3,0.3,Lead 6,,Drums 5,0.5,,
+15,Fabienk,Angine de Poitrine,Vocals 1,0.1,Bass 7,3,Lead 4,3,Drums 6,5,,
+15,Going Faster,Epic Games,Vocals 4,0.4,Bass 5,0.5,Lead 4,0.4,Drums 6,,,
+15,Invincible,Epic Games,Vocals 4,0.4,Bass 7,,Lead 6,,Drums 6,,,
+15,Self Aware,Temper City,Vocals 3,0.3,Bass 2,0.2,Lead 2,0.2,Drums 2,0.2,,
+15,Hot Blooded,New Constellations,Vocals 3,0.3,Bass 2,0.2,Lead 1,0.1,Drums 3,0.3,,
+15,Jane!,The Long Faces,Vocals 5,0.5,Bass 4,0.4,Lead 5,0.5,Drums 5,0.5,,
+15,Spend Dat ,Yung Miami,Vocals 6,,Bass 2,0.2,Lead 3,0.3,Drums 3,0.3,,
+15,Boston,STELLA LEFTY,Vocals 3,0.3,Bass 1,0.1,Lead 4,0.4,Drums 2,0.2,,
+15,Can You Feel My Heart,Bring Me The Horizon,Vocals 4,0.4,Bass 3,0.3,Lead 4,0.4,Drums 5,0.5,,
